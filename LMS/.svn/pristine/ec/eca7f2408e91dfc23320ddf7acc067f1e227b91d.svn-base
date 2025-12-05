@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 6 Oct, 2015 10:19:14 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.MswipeRunner" table="IHP_MSWIPE_RUNNER">
+        <id name="recordid" type="java.lang.Integer">
+            <column name="RECORD_ID" />
+            <generator class="increment" />
+        </id>
+        <property name="name" type="java.lang.String">
+            <column name="NAME"/>
+        </property>
+         <property name="runnerID" type="java.lang.String" not-null="true">
+            <column name="RUNNER_ID" />
+        </property>
+        <property name="location" type="java.lang.String">
+            <column name="LOCATION" />
+        </property>
+        <property name="creation_Date" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property>
+         <property name="modified_date" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property>
+        <property name="enabled" type="java.lang.Boolean">
+            <column name="ENABLE" />
+        </property>
+        <property name="empID" type="java.lang.Integer">
+            <column name="EMP_ID" />
+        </property>
+    </class>
+</hibernate-mapping>

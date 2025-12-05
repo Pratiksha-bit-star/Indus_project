@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.GeneCounselingSummaryReportFollowupPojo" table="IHP_GENE_COUNS_SUMMARY_FOLP">
+<id name="record_id" type="int">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="beneficary_id" type="java.lang.String">
+			<column name="BENEFICARY_ID" />
+		</property>
+		<property name="significant_clinical_history" type="java.lang.String">
+			<column name="SIGNIFICANT_CLINICAL_HISTORY" />
+		</property>
+		<property name="nutrition_and_fitness" type="java.lang.String">
+			<column name="NUTRITION_AND_FITNESS" />
+		</property>
+		<property name="addtional_remarks" type="java.lang.String">
+			<column name="ADDITIONAL_REMARKS" />
+		</property>
+		   <property name="modified_date" type="java.util.Date" update="true">
+            <column name="MODIFIED_DATE" />
+        </property>
+        <property name="updated_by" type="java.lang.String" update="true">
+            <column name="updated_by" />
+        </property>
+        <property name="report_version" type="java.lang.String">
+            <column name="REPORT_VERSION" />
+        </property>
+          <property name="nutrition_and_fitness_add" type="java.lang.String">
+            <column name="NUTRITION_AND_FITNESS_ADD" />
+        </property>
+	</class>
+</hibernate-mapping>

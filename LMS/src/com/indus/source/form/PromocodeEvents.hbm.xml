@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.PromocodeEvents" table="PROMOCODE_EVENTS">
+		<id name="recordid" type="int">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="eventcode" type="java.lang.String">
+			<column name="EVENT_CODE" />
+		</property>
+		<property name="eventname" type="java.lang.String">
+			<column name="EVENT_NAME" />
+		</property>
+		<property name="eventdescription" type="java.lang.String">
+			<column name="EVENT_DESCRIPTION" />
+		</property>
+	</class>
+</hibernate-mapping>

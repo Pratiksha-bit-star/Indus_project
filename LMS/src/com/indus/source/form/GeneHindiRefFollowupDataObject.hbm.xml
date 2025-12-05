@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.GeneHindiRefFollowupDataPojo" table="IHP_GENE_HINDI_REF_FOLLOWUP">
+		<id name="record_id" type="int">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="term_in_report" type="java.lang.String">
+			<column name="TERM_IN_REPORT" />
+		</property>
+		<property name="common_name" type="java.lang.String">
+			<column name="COMMON_NAME" />
+		</property>
+		<property name="priority" type="java.lang.String">
+			<column name="PRIORITY" />
+		</property>
+	</class>
+</hibernate-mapping>

@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.indus.source.form.IhpGeneMicronutrientHistory"
+           table="IHP_GENE_MICRNUTRIENT_HISTORY">
+        <id name="record_id" type="long">
+            <column name="RECORD_ID" />
+            <generator class="sequence">
+                <param name="sequence">micronutrienthistory_seq</param> 
+            </generator>
+        </id>
+         <property name="beneficary_id" type="java.lang.String">
+            <column name="BENEFICARY_ID" />
+        </property>
+         <property name="micronutrient" type="java.lang.String">
+            <column name="MICRONUTRIENT" />
+        </property>
+         <property name="current_value1" type="int">
+            <column name="CURRENT_VALUE1" />
+        </property>
+         <property name="current_value2" type="int">
+            <column name="CURRENT_VALUE2" />
+        </property>
+        <property name="suggested_value1" type="int">
+            <column name="SUGGESTED_VALUE1" />
+        </property>
+           <property name="suggested_value2" type="int">
+            <column name="SUGGESTED_VALUE2" />
+        </property>
+        <property name="version_type" type="java.lang.String">
+            <column name="VERSION_TYPE" />
+        </property>
+        <property name="created_by" type="java.lang.String">
+            <column name="CREATED_BY" />
+        </property>
+        <property name="creation_date" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property>
+        <property name="modified_date" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property>
+   </class>
+</hibernate-mapping>

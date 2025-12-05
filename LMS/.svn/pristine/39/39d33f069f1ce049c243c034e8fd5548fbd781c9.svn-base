@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.indus.source.form.HctFollowUp" table="HctFollowUp" dynamic-update="true">
+      <id name="Record_Id" type="string">
+            <column name="Record_Id" />
+            <generator class="increment" />
+        </id>
+        <property name="Hospital_Name" column="Hospital_Name" type="string" />
+        <property name="Status" column="Status" type="string" />
+        <property name="Sub_Status" column="Sub_Status" type="string" />
+        <property name="followupDate" column="followupDate" type="string" />
+        <property name="Patient" column="Patient" type="string" />
+        <property name="Insurance" column="Insurance" type="string" />
+        <property name="Hospital" column="Hospital" type="string" />
+        <property name="AdmissionDate" column="AdmissionDate" type="string" />
+        <property name="reason" column="reason" type="string" />
+        <property name="Admission_Count" column="Admission_Count" type="string" />
+        <property name="Folloup_Sub_Date" column="Folloup_Sub_Date" type="string" />
+        <property name="Approximate_Cost" column="Approximate_Cost" type="big_decimal" />
+        <property name="Probability" column="Probability" type="string" />
+        <property name="no_of_followups" column="no_of_followups" type="int" />
+        <property name="Contact_No" column="Contact_No" type="string" />   
+    </class>
+</hibernate-mapping>

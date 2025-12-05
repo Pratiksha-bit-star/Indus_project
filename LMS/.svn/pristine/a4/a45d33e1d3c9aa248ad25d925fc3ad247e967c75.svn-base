@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+                                   
+<hibernate-mapping>
+	<class name="com.indus.source.form.maEvent" table="IHP_MA_EVENT">
+		<id name="event_id" type="java.lang.Integer">
+			<column name="EVENT_ID"/>
+			<generator class="increment"/>  
+		</id>
+	 	<property name="event_type" type="java.lang.String">
+            <column name="EVENT_TYPE" />
+        </property>
+    	<property name="event_name" type="java.lang.String">
+            <column name="EVENT_NAME" />
+        </property>
+        <property name="image_url" type="java.lang.String">
+            <column name="IMAGE_URL" />
+        </property>
+   		<property name="image_redirection_url" type="java.lang.String">
+            <column name="IMAGE_REDIRECTION_URL" />
+        </property>
+         <property name="created_date" type="java.util.Date" update="false">
+            <column name="CREATED_DATE" />
+        </property>
+          <property name="created_by" type="java.lang.String">
+            <column name="CREATED_BY" />
+        </property>
+          <property name="enabled" type="java.lang.Boolean">
+            <column name="ENABLED" />
+        </property>
+          <property name="modified_date" type="java.sql.Timestamp">
+            <column name="MODIFIED_DATE" />
+        </property>
+        </class>	
+</hibernate-mapping>

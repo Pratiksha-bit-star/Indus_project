@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 9, 2014 12:57:56 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+ <class name="com.indus.source.process.DeliveryPartner" table="IHP_DELIVERY_PARTNER">
+  <id name="record_id" type="int" >
+   <column name="RECORD_ID"/>
+       <generator class="increment"/>
+  </id>
+  <property generated="never" lazy="false" name="modifiedDate" type="java.sql.Timestamp">
+   <column name="MODIFIED_DATE"/>
+  </property>
+  <property generated="never" lazy="false" name="creationDate" type="java.sql.Timestamp" update="false">
+   <column name="CREATION_DATE"/>
+  </property>
+  <property generated="never" lazy="false" name="state" type="java.lang.String">
+   <column name="STATE"/>
+  </property>
+  <property generated="never" lazy="false" name="city" type="java.lang.String">
+   <column name="CITY"/>
+  </property>
+  <property generated="never" lazy="false" name="centername" type="java.lang.String">
+   <column name="CENTER_NAME"/>
+  </property>
+  <property generated="never" lazy="false" name="centeraddress" type="java.lang.String">
+   <column name="CENTER_ADDRESS"/>
+  </property>
+  <property generated="never" lazy="false" name="contactperson" type="java.lang.String">
+   <column name="CONTACT_PERSON"/>
+  </property>
+  <property generated="never" lazy="false" name="email" type="java.lang.String">
+   <column name="EMAIL"/>
+  </property>
+  <property generated="never" lazy="false" name="contact" type="java.lang.String">
+   <column name="CONTACT"/>
+  </property>
+  <property generated="never" lazy="false" name="packageper" type="java.lang.String">
+   <column name="PACKAGE_PER"/>
+  </property>  
+  <property generated="never" lazy="false" name="username" type="java.lang.String" update="false">
+   <column name="USER_NAME"/>
+  </property>  
+  <property generated="never" lazy="false" name="modUsername" type="java.lang.String">
+   <column name="MODIFIED_USERNAME"/>
+  </property>
+  <property generated="never" lazy="false" name="enable" type="java.lang.Boolean" >
+   <column name="ENABLE"/>
+  </property>
+ </class>
+</hibernate-mapping>

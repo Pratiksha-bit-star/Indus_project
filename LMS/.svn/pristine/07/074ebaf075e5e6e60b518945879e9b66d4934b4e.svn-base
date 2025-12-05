@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 10, 2014 5:48:31 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+ <class name="com.indus.source.process.Leadprocess" table="IHP_PROCESSING">
+  <id name="record_no" type="int">
+   <column name="RECORD_NO"/>
+   <generator class="increment"/>
+  </id>
+  <property generated="never" lazy="false" name="que_id" type="int">
+   <column name="QUE_ID"/>
+  </property>
+  
+   <many-to-one cascade="all" class="com.indus.source.process.AllLead"
+   column="RECORD_ID" name="AllLead" not-null="true" unique="true"/>
+   
+  <property generated="never" lazy="false" name="leadtype" type="java.lang.String">
+   <column name="LEAD_TYPE"/>
+  </property>
+  <property generated="never" lazy="false" name="proccesdate" type="java.sql.Timestamp">
+   <column name="PROCESSING_DATE"/>
+  </property>
+  <property generated="never" lazy="false" name="status" type="java.lang.String">
+   <column name="STATUS"/>
+  </property>
+  <property generated="never" lazy="false" name="orderId" type="java.lang.String">
+   <column name="ORDER_ID"/>
+  </property>
+  <property generated="never" lazy="false" name="memberId" type="java.lang.String">
+   <column name="MEMBER_ID"/>
+  </property>
+  <property generated="never" lazy="false" name="modifydate" type="java.sql.Timestamp">
+   <column name="MODIFIED_DATE"/>
+  </property>
+ </class>
+</hibernate-mapping>

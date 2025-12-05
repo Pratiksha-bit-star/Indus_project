@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 14 Sep, 2015 12:37:15 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.EmployeeDSRStatusPer" table="IHP_EMP_DSR_MST_STATUS_PER">
+		<id name="RECORD_ID" type="java.lang.Integer">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="STATUS_PERCENTAGE" type="java.lang.String">
+			<column name="STATUS_PERCENTAGE" />
+		</property>
+	</class>
+</hibernate-mapping>

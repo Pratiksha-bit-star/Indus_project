@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 29 Sep, 2015 5:59:46 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.MswipeFollowupMaster" table="IHP_MSWIPE_FOLLOWUPMASTER">
+        <id name="record_id" type="java.lang.Integer">
+            <column name="RECORD_ID" />
+            <generator class="assigned" />
+        </id>
+        <property name="creation_date" type="java.util.Date">
+            <column name="CREATION_DATE" />
+        </property>
+        <property name="tamplate_code" type="java.lang.String">
+            <column name="TAMPLATE_CODE" />
+        </property>
+        <property name="description" type="java.lang.String">
+            <column name="DESCRIPTION" />
+        </property>
+        <property name="enable" type="boolean">
+            <column name="ENABLE" />
+        </property>
+        <property name="sms_template" type="java.lang.String">
+            <column name="SMS_TEMPLATE" />
+        </property>
+    </class>
+</hibernate-mapping>

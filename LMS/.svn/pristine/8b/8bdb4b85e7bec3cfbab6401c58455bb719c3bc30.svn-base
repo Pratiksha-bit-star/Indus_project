@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.GeneNutriCurationcDataPojo" table="IHP_GEN_NUTRI_CURATION">
+		<id name="record_id" type="java.lang.Integer">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="phenotype" type="java.lang.String">
+			<column name="PHENOTYPE" />
+		</property>
+		<property name="genotype" type="java.lang.String">
+			<column name="GENOTYPE" />
+		</property>
+		<property name="gene" type="java.lang.String">
+			<column name="GENE" />
+		</property>
+		  <property name="outcome" type="java.lang.String">
+            <column name="OUTCOME" />
+        </property>
+          <property name="your_results" type="java.lang.String">
+            <column name="YOURRESULTS" />
+        </property>
+          <property name="category" type="java.lang.String">
+            <column name="CATEGORY" />
+        </property>
+          <property name="inference" type="java.lang.String">
+            <column name="INFERENCE" />
+        </property>
+          <property name="reference" type="java.lang.String">
+            <column name="REFERENCE" />
+        </property>
+          <property name="journal" type="java.lang.String">
+            <column name="JOURNAL" />
+        </property>
+          <property name="comments" type="java.lang.String">
+            <column name="COMMENTS" />
+        </property>
+          <property name="curated_by" type="java.lang.String">
+            <column name="CURATEDBY" />
+        </property>
+          <property name="current_date" type="java.util.Date">
+            <column name="CURATEDDATE" />
+        </property>
+          <property name="qc_one" type="java.lang.String">
+            <column name="QCONE" />
+        </property>
+          <property name="coment_one" type="java.lang.String">
+            <column name="COMENTONE" />
+        </property>
+          <property name="qc_two" type="java.lang.String">
+            <column name="QCTWO" />
+        </property>
+          <property name="coment_two" type="java.lang.String">
+            <column name="COMENTTWO" />
+        </property>
+          <property name="approved_by" type="java.lang.String">
+            <column name="APPROVEDBY" />
+        </property>
+         <property name="approved_date" type="java.util.Date">
+            <column name="APPROVEDDATE" />
+        </property>
+        <property name="rsid" type="java.lang.String" >
+            <column name="RSID" />
+        </property>
+	</class>
+</hibernate-mapping>

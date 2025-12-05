@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 4, 2014 11:57:59 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.NewsForMarcom" table="IHP_NEWS_FOR_MARCOM">
+        <id name="recordID" type="java.lang.Integer">
+            <column name="recordID" />
+            <generator class="increment" />
+        </id>
+        <property name="CATEGORY" type="java.lang.String">
+            <column name="CATEGORY" />
+        </property>
+        <property name="CATEGORY_TYPE" type="java.lang.String">
+            <column name="CATEGORY_TYPE" />
+        </property>
+        <property name="DOMAIN" type="java.lang.String">
+            <column name="DOMAIN" />
+        </property>
+        <property name="TITLE" type="java.lang.String">
+            <column name="TITLE" />
+        </property>
+        <property name="PUBLISHER" type="java.lang.String">
+            <column name="PUBLISHER" />
+        </property>
+        <property name="SLIDER_IMAGE" type="java.lang.String">
+            <column name="SLIDER_IMAGE" />
+        </property>
+        <property name="PAGE_IMAGE" type="java.lang.String">
+            <column name="PAGE_IMAGE" />
+        </property>
+         <property name="SLIDER_THUMB" type="java.lang.String">
+            <column name="SLIDER_THUMB" />
+        </property>
+         <property name="SMALL_DESCRIPTION" type="java.lang.String">
+            <column name="SMALL_DESCRIPTION" />
+        </property>
+         <property name="DETAIL_DESCRIPTION" type="java.lang.String">
+            <column name="DETAIL_DESCRIPTION" />
+        </property>
+        <property name="GALLARY_NAME" type="java.lang.String">
+            <column name="GALLARY_NAME" />
+        </property>
+        <property name="TEST_MONIAL_BY" type="java.lang.String">
+            <column name="TEST_MONIAL_BY" />
+        </property>
+        <property name="TEST_MONIAL_FROM" type="java.lang.String">
+            <column name="TEST_MONIAL_FROM" />
+        </property>
+        <property name="VEDIO_URL" type="java.lang.String">
+            <column name="VEDIO_URL" />
+        </property>
+        <property name="PUBLISHER_TABLE" type="java.lang.String">
+            <column name="PUBLISHER_TABLE" />
+        </property>
+        <property name="PRIORITY" type="java.util.Date">
+            <column name="PRIORITY" />
+        </property>
+        <property name="URL" type="java.lang.String">
+            <column name="URL" />
+        </property>
+        <property name="PDF_URL" type="java.lang.String">
+            <column name="PDF_URL" />
+        </property>
+        <property name="PAGE_ID" type="java.lang.Integer">
+            <column name="PAGE_ID" />
+        </property>
+        <property name="STATUS" type="java.lang.String">
+            <column name="STATUS" />
+        </property>
+        <property name="DTAE" type="java.lang.Integer">
+            <column name="DTAE" />
+        </property>
+        <property name="MONTH" type="java.lang.String">
+            <column name="MONTH" />
+        </property>
+         <property name="YEAR" type="java.lang.Integer">
+            <column name="YEAR" />
+        </property>
+         <property name="CREATE_DATE" type="java.util.Date">
+            <column name="CREATE_DATE" />
+        </property>
+          <property name="META_TITLE" type="java.lang.String">
+            <column name="META_TITLE" />
+        </property>
+        <property name="META_DESC" type="java.lang.String">
+            <column name="META_DESC" />
+        </property>
+        <property name="META_KEYWORDS" type="java.lang.String">
+            <column name="META_KEYWORDS" />
+        </property>
+     <property name="ENABLED" type="java.lang.Boolean">
+            <column name="ENABLED" default="1" />
+        </property>
+    </class>
+</hibernate-mapping>

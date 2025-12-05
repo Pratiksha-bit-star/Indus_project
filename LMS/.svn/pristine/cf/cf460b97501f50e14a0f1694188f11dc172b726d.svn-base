@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.PromocodeDetails" table="PROMOCODE_DETAILS">
+		<id name="recordid" type="int">
+			<column name="PROMOCODE_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="eventcode" type="java.lang.String">
+			<column name="EVENT_CODE" />
+		</property>
+		<property name="promocode" type="java.lang.String">
+			<column name="PROMOCODE" />
+		</property>
+		<property name="type" type="java.lang.String">
+			<column name="TYPE" />
+		</property>
+		<property name="usedbefore" type="java.lang.String">
+			<column name="USED_BEFORE" />
+		</property>
+		<property name="status" type="java.lang.String">
+			<column name="STATUS" />
+		</property>
+		<property name="usagecount" type="java.lang.String">
+			<column name="USAGE_COUNT" />
+		</property>
+		<property name="specialpromo" type="java.lang.String">
+			<column name="SPECIAL_PROMO" />
+		</property>
+		<property name="fromdate" type="java.util.Date">
+			<column name="FROM_DATE" />
+		</property>
+		<property name="todate" type="java.util.Date">
+			<column name="TO_DATE" />
+		</property>
+	</class>
+</hibernate-mapping>

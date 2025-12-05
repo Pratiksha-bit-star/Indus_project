@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.GeneSummaryAutoMasterDataPojo" table="IHP_GENE_COUNS_AUTO_SUM_MASTER">
+		<id name="record_id" type="int">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="traits" type="java.lang.String">
+			<column name="TRAITS" />
+		</property>
+		<property name="outcome" type="java.lang.String">
+			<column name="OUTCOME" />
+		</property>
+		<property name="result" type="java.lang.String">
+			<column name="RESULT" />
+		</property>
+		<property name="combination_code" type="java.lang.String">
+			<column name="COMBINATION_CODE" />
+		</property>
+		<property name="comb_code_details" type="java.lang.String">
+			<column name="COMBINATION_DETAILS" />
+		</property>
+		<property name="bmi_normal" type="java.lang.String">
+			<column name="BMI_NORMAL" />
+		</property>
+		<property name="bmi_overweight" type="java.lang.String">
+			<column name="BMI_OVERWEIGHT" />
+		</property>
+		<property name="bmi_obese" type="java.lang.String">
+			<column name="BMI_OBESE" />
+		</property>
+		<property name="bmi_underweight" type="java.lang.String">
+			<column name="BMI_UNDERWEIGHT" />
+		</property>
+		<property name="children_group" type="java.lang.String">
+			<column name="CHILDREN_GROUP" />
+		</property>
+		<property name="teenagers" type="java.lang.String">
+			<column name="TEENAGERS" />
+		</property>
+	     <property name="creation_date" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property>
+		   <property name="modified_date" type="java.util.Date" update="true">
+            <column name="MODIFIED_DATE" />
+        </property>
+          <property name="created_by" type="java.lang.String" update="false">
+            <column name="CREATED_BY" />
+        </property>
+        <property name="updated_by" type="java.lang.String">
+            <column name="updated_by" />
+        </property>
+        <property name="priority" type="int">
+            <column name="PRIORITY" />
+        </property>
+          <property name="report_version" type="java.lang.String">
+            <column name="REPORT_VERSION" />
+        </property>
+	</class>
+</hibernate-mapping>

@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 4, 2014 11:57:59 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.TEMPLATE_MAILER" table="IHP_TEMPLATE_MAILER">
+        <id name="recordID" type="java.lang.Integer">
+            <column name="RECORD_ID" />
+            <generator class="increment" />
+        </id>
+        <property name="MAIL_TYPE" type="java.lang.String">
+            <column name="MAIL_TYPE" />
+        </property>
+        <property name="MAIL_SUB_TYPE" type="java.lang.String">
+            <column name="MAIL_SUB_TYPE" />
+        </property>
+        <property name="MAIL_SUBJECT" type="java.lang.String">
+            <column name="MAIL_SUBJECT" />
+        </property>
+        <property name="MAIL_CONTENT" type="java.lang.String">
+            <column name="MAIL_CONTENT" />
+        </property>       
+        <property name="START_DATE" type="java.util.Date">
+            <column name="START_DATE" />
+        </property>
+        <property name="END_DATE" type="java.util.Date">
+            <column name="END_DATE" />
+        </property>  
+        <property name="ENABLED" type="boolean">
+            <column name="ENABLED" default="1"/>
+        </property> 
+        <property name="CREATION_DATE" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property>
+        <property name="MODIFIED_DATE" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property>
+        <property name="CREATED_BY" type="java.lang.String" update="false">
+            <column name="CREATED_BY" />            
+        </property>
+         <property name="UPDATED_BY" type="java.lang.String">
+            <column name="UPDATED_BY" />            
+        </property>
+    </class>
+</hibernate-mapping>

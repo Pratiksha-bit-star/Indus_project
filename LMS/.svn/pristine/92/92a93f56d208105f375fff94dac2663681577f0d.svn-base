@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-4.0.xsd">
+
+	<bean id="excelView" class="com.indus.source.export.ExcelBuilder" />
+	<bean id="excelViewTr" class="com.indus.source.export.ExcelBuilderTransaction" />
+	<bean id="excelAtom" class="com.indus.source.export.AtomReportExport" />
+	<bean id="excelgraph" class="com.indus.source.export.GraphReportExport" />
+	<bean id="disabledleadsexcel" class="com.indus.source.export.DisabledLeadsExport" />
+	<bean id="excelOffline" class="com.indus.source.export.OfflineTxnRepExport" />
+	<bean id="excelQckLdPrcsg" class="com.indus.source.export.QckLeadProcessing" />
+	<bean id="excelb2bQckLdPrcsg" class="com.indus.source.export.B2BQckLeadProcessing" />
+	<bean id="excelLMS" class="com.indus.source.export.LMSReportExport" />
+	<bean id="excelDP" class="com.indus.source.export.dataExportDeliveryPartner" />
+	<bean id="excelMessengerSheet" class="com.indus.source.export.MessangerExportReport" />
+	<bean id="excelMswipeTr" class="com.indus.source.export.MswipeTransaction" />
+	<bean id="excelAgencyLeads" class="com.indus.source.export.AgencyReportExport" />
+	<bean id="excelCorporateLeads" class="com.indus.source.export.CorporateReportExport" />
+	<bean id="excelMswipeFollowupReport" class="com.indus.source.export.MswipeFollowupReport" />
+	<bean id="excelHimsIHPReport" class="com.indus.source.export.HimsIHPReport" />
+	<bean id="excelHimsDLPLReport" class="com.indus.source.export.HimsDLPLReport" />
+	<bean id="excelHimsAllReport" class="com.indus.source.export.HimsAllReport" />
+	<bean id="exportMailerReports" class="com.indus.source.export.AutoMailerReport" />
+	<bean id="exportActiveUserReports" class="com.indus.source.export.ActiveUserReport" />
+	<bean id="exportPreRegistrationProcess" class="com.indus.source.export.PreRegistrationProcess" />
+	<bean id="exportPHCLeads" class="com.indus.source.export.PHCLeads" />
+	<bean id="exportActivityReport" class="com.indus.source.export.ActivityReport" />
+	<bean id="exportCorporateLeadFollowUp" class="com.indus.source.export.CorporateLeadFollowUp" />
+	<bean id="exportphcFollowUpDataReports" class="com.indus.source.export.phcFollowUpDataReports" />
+	<bean id="exportCorpoFollowupReports" class="com.indus.source.export.CorporateFollowUpReports" />
+	<bean id="exportB2BLeadfollowup" class="com.indus.source.export.B2BLeadFollowup" />
+	<bean id="exportFoodHandlerLeadfollowup" class="com.indus.source.export.FoodHandlerLeadFollowup" />
+	<bean id="exportIndFollowupReports" class="com.indus.source.export.AllLeadsFollowupReports" />
+	<bean id="exportEmpanelmentLeads" class="com.indus.source.export.EmpanelmentReportExport" />
+	<bean id="exportEmpanelmentLeadsHtc" class="com.indus.source.export.EmplamentReportExportForHct" />
+	<bean id="exportMVTLeads" class="com.indus.source.export.MVTReportExport" />
+	<bean id="exportPhcReportsData" class="com.indus.source.export.PhcReportExport" />
+	<bean id="exportUaeCorporateData" class="com.indus.source.export.UaeCorporateDataExport" />
+	<bean id="exportTransactionReport" class="com.indus.source.export.TransactionReportMaster" />
+	<bean id="exportUaeCorporateLeadFollowUp" class="com.indus.source.export.UaeCorporateFollowupExport" />
+	<bean id="exportEmpanelmentLeadFollowUp" class="com.indus.source.export.EmpanelmentFollowUpExport" />
+	<bean id="exportUserTrackReports" class="com.indus.source.export.UserTrackExportData" />
+	
+	<bean id="exportMedGenelist" class="com.indus.source.export.MedGeneExportData" />
+	
+	
+	<bean id="exportMarketingLeadFollowUp" class="com.indus.source.export.MarketingLeadFollowUp" />
+	
+	 <bean id="exportUserTrackReportsIHP" class="com.indus.source.export.UserTrackExportDataIHP" />
+	 
+ 	<bean id="exportGeneReport" class="com.indus.source.export.ExcelGeneticsReport" />
+    <bean id="exportGenePDFReport" class="com.indus.source.export.GeneticsPdfReport" />
+    <bean id="exportGenePDFReportMarathi" class="com.indus.source.export.GeneticsPdfReportMarathi" />
+    <bean id="exportSummaryReport" class="com.indus.source.export.GeneticsSummaryReport" /> 
+    <bean id="exportSummaryReportCustmization" class="com.indus.source.export.GeneticsSummaryReportCustmization" />
+    <bean id="exportMedSummaryReport" class="com.indus.source.export.MednawiseSummaryReport" />
+    <bean id="exportMedSummaryReportCustmization" class="com.indus.source.export.MednawiseSummaryReportCustmization" />
+    
+    <bean id="exportGeneSummaryReport" class="com.indus.source.export.ExcelSummaryReport" />
+    <bean id="exportGeneticsSummaryReportsData" class="com.indus.source.export.ExportGeneticsSummaryReportsData" />
+    <bean id="exportGenePDFReportHindi" class="com.indus.source.export.GeneticsPdfReportHindi" />
+    <bean id="exportGenePDFReportVersion2" class="com.indus.source.export.GeneticsPdfReportVersion2" />
+    <bean id="exportGenePDFReportForGlobe" class="com.indus.source.export.GeneticPdfReportForGlobe" />
+	<bean id="exportUserSummary" class="com.indus.source.export.GeneticsPdfReport" />
+    <bean id="exportSprintReportData" class="com.indus.source.export.SprintReportDataExport" />
+    <bean id="exportGoogleDashboardReport" class="com.indus.source.export.DashboardDataExport" />
+    <bean id="exportGeneticsMarathiPdfReportVersion2" class="com.indus.source.export.GeneticsMarathiPdfReportVersion2" />
+    <bean id="exportGenePDFReportVersion2.2" class="com.indus.source.export.GeneticsCovidPdfReportVersion" />
+    <bean id="exportGenePDFReportVersion2.3" class="com.indus.source.export.GeneticsPdfReportVersionWellness" />
+    <bean id="exportGenePDFReportVersion2.4" class="com.indus.source.export.GeneticsPdfReportVersionHealthHabit" />
+    <bean id="exportGeneticsHindiPdfReportVersion2" class="com.indus.source.export.GeneticsHindiPdfReportVersion2" />
+    <bean id="exportGeneMarathiReportVersion2.3" class="com.indus.source.export.GeneticsMarathiReportWellness" />
+   	<bean id="exportMVTLeadfollowup" class="com.indus.source.export.MVTLeadFollowup" />
+   	<bean id="exportSkinSleepSummaryReport" class="com.indus.source.export.DnawiseGeneticsSkinAndSleepReport" />
+   	<bean id="exportSleepSummaryReport" class="com.indus.source.export.DnawiseGeneticsSleepReport" />
+   	<bean id="exportSleepSummaryReportAutomation" class="com.indus.source.export.DnawiseGeneticsSleepReportAutomation" />
+   	<bean id="exportFeedbackData" class="com.indus.source.export.ExportCorporateFeedbackData" />
+    <bean id="exportSkinReportAutomation" class="com.indus.source.export.DnawiseGeneticsSkinReportAutomation" />
+     <bean id="exportSkinReportAutomation_GSI" class="com.indus.source.export.DnawiseGeneticsSkinReportAutomation_GSI" />
+        <bean id="exportSkinReportAutomation_AVISA" class="com.indus.source.export.DnawiseGeneticsSkinReportAutomation_AVISA" />
+        <bean id="exportSkinReportAutomation_AQUA" class="com.indus.source.export.DnawiseGeneticsSkinReportAutomation_AQUA" />
+        
+    <bean id="exportGenePDFReportVersion2Health" class="com.indus.source.export.GeneticsPdfReportVersion2Health" />
+    <bean id="exportGenePDFReportVersion2Nutri" class="com.indus.source.export.GeneticsPdfReportVersion2Nutri" />
+    <bean id="exportGenePDFReportVersion2Fitness" class="com.indus.source.export.GeneticsPdfReportVersion2Fitness" />
+    <bean id="exportGenePDFReportVersion2Habit" class="com.indus.source.export.GeneticsPdfReportVersion2Habit" />
+    <bean id="exportGenePDFReportVersion2HealthFitness" class="com.indus.source.export.GeneticsPdfReportVersion2HealthFitness" />
+    <bean id="exportGenePDFReportVersion2HealthNutritionFitness" class="com.indus.source.export.GeneticsPdfReportVersion2HealthNutritionFitness" />
+    <bean id="exportGenePDFReportVersion2HealthNutrition" class="com.indus.source.export.GeneticsPdfReportVersion2HealthNutrition" />    
+    <bean id="exportGenePDFReportVersion2NutritionFitness" class="com.indus.source.export.GeneticsPdfReportVersion2NutritionFitness" /> 
+    <bean id="exportGenePDFReportVersion2NutritionFitnessHabit" class="com.indus.source.export.GeneticsPdfReportVersion2NutritionFitnessHabit" /> 
+    <bean id="exportGenePDFReportVersion2FitnessHabit" class="com.indus.source.export.GeneticsPdfReportVersion2FitnessHabit" /> 
+    <bean id="exportSleepSummaryReportAutomation_AQUA" class=" com.indus.source.export.DnawiseGeneticsSleepReportAutomation_Aqua" />
+    </beans>

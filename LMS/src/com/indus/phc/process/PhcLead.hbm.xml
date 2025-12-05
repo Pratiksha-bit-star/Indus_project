@@ -1,0 +1,137 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 14 Sep, 2015 12:37:15 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.phc.process.PhcLead" table="IHP_PHC_LEADS">
+       
+         <id name="record_id" type="java.lang.Integer">
+   <column name="RECORD_ID"/>
+	    <generator class="sequence">	   
+	   <param name="sequence">IHP_PHCLEADS_SEQ</param>
+	    </generator>
+  </id>
+        
+      
+        <property name="lead_name" type="java.lang.String" length="50">
+            <column name="LEAD_NAME" />
+        </property>
+        
+        <property name="mobile" type="java.lang.String" length="15">
+            <column name="MOBILE" />
+        </property>  
+        
+        <property name="alternateNo" type="java.lang.String" length="15">
+            <column name="ALTERNATE_NUMBER" />
+        </property>
+        
+        <property name="email" type="java.lang.String" length="30">
+            <column name="EMAIL" />
+        </property>
+      
+         
+             <property name="cityName" type="java.lang.String" length="30">
+            <column name="CITY" />
+        </property>
+        
+    <!--     <property name="stateName" type="java.lang.String">
+            <column name="STATE" />
+        </property>   -->
+        
+         <property name="country" type="java.lang.String" length="30">
+            <column name="COUNTRY" />
+        </property>  
+        
+        <property name="pincode" type="java.lang.String" length="10">
+         <column name="PINCODE" />
+        </property>  
+        <property name="activityId" type="java.lang.String" length="30">
+           <column name="ACTIVITY_ID" />
+        </property>  
+        <property name="activityType" type="java.lang.String" length="30">
+        <column name="ACTIVITY_TYPE" />
+        </property>    
+         
+        <property name="status" type="java.lang.String" length="30">
+            <column name="STATUS" />
+        </property>   
+       
+        <property name="groupLocation" type="java.lang.String" length="15">
+            <column name="GROUP_LOCATION" />
+        </property>
+        
+         <property name="enable" type="java.lang.Boolean" length="2">
+            <column name="ENABLED" />
+        </property>
+       
+          <property name="createdBy" type="java.lang.String" length="30">
+            <column name="CREATED_BY"  />
+        </property>
+        
+        <property name="organiserphc" type="java.lang.String" length="10">
+            <column name="PHC_ID"  />
+        </property>
+        
+        <property name="saletype" type="java.lang.String" length="30">
+            <column name="SALE_TYPE" />
+       </property>
+         <property name="packagetaken" type="java.lang.String" length="30">
+            <column name="PACKAGE_TAKEN" />
+       </property>
+        <property name="packageamount" type="java.lang.Integer" length="5">
+            <column name="PACKAGE_AMOUNT" />
+       </property>        
+           <property name="nooffolowups" type="java.lang.Integer" length="3">
+            <column name="NO_OF_FOLLOWUPS" />
+       </property> 
+          <property name="memberID" type="java.lang.String" length="6">
+            <column name="MEMBER_ID" />
+       </property> 
+        <property name="creationDate" type="java.util.Date" update="false">
+            <column name="CREATED_DATETIME" />
+        </property>
+       
+         <property name="modifieddate" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property>
+        
+        <property name="currentleadstatus" type="java.lang.String" length="30">
+            <column name="CURRENT_LEAD_STATUS" />
+        </property>
+        <set name="phcLeadFollowups" table="IHP_PHCLEADS_FOLLOWUPS" 
+				inverse="true" lazy="true"  cascade="all" >
+            <key>
+                <column name="PHCLEADS_RECORD_ID" />
+            </key>
+            <one-to-many class="com.indus.phc.process.PHCLeadsFollowups"/>
+        </set>
+
+     <property name="updatedBy" type="java.lang.String">
+            <column name="UPDATED_BY" />
+        </property> 
+          <property name="assignedTo" type="java.lang.String">
+            <column name="ASSIGNED_TO" />
+        </property> 
+          <property name="comments" type="java.lang.String">
+            <column name="COMMENTS" />
+        </property>  
+          <property name="employeeId" type="java.lang.Integer">
+            <column name="EMPLOYEE_ID" />
+        </property>      
+         <property name="member_id" type="java.lang.String">
+            <column name="MEM_ID" />
+        </property> 
+       <property name="next_followup_date" type="java.util.Date">
+            <column name="NEXT_FOLLOWUP_DATE" />
+        </property>
+         <property name="next_followup_type" type="text">
+            <column name="NEXT_FOLLOWUP_TYPE" />
+        </property>        
+       <filter name="ASSIGNED_TO" condition="ASSIGNED_TO IN(:assignedTo)"></filter>
+        
+    </class>
+    
+    <filter-def name="ASSIGNED_TO">
+    <filter-param name="assignedTo" type="java.lang.String"/>
+    </filter-def>
+</hibernate-mapping>

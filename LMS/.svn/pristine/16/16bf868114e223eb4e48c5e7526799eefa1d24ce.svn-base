@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 9, 2014 12:57:56 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+ <class name="com.indus.source.process." table="LEAD_ALLSOURCE">
+  <id name="record_id" type="int">
+   <column name="RECORD_ID"/>
+            <generator class="sequence" >
+            <param name="sequence">source_lead</param>
+            </generator>
+  </id>
+  <property generated="never" lazy="false" name="ldate" type="java.sql.Timestamp">
+   <column name="LEAD_DATE"/>
+  </property>
+  <property generated="never" lazy="false" name="source" type="java.lang.String">
+   <column name="SOURCE"/>
+  </property>
+  <property generated="never" lazy="false" name="clientname" type="java.lang.String">
+   <column name="CLIENT_NAME"/>
+  </property>
+  <property generated="never" lazy="false" name="contno" type="java.lang.String">
+   <column name="CONTACT_NO"/>
+  </property>
+  <property generated="never" lazy="false" name="email" type="java.lang.String">
+   <column name="EMAIL"/>
+  </property>
+  <property generated="never" lazy="false" name="city" type="java.lang.String">
+   <column name="CITY"/>
+  </property>
+  <property generated="never" lazy="false" name="query" type="java.lang.String">
+   <column name="QUERY"/>
+  </property>
+ 
+  <property generated="never" lazy="false" name="callername" type="java.lang.String">
+   <column name="CALLER_NAME"/>
+  </property>
+
+  
+
+  <property name="sourth" type="java.lang.String" generated="never" lazy="false">
+  	<column name="SOURCE_THROUGH"></column>
+  </property>
+
+
+   <property generated="never" lazy="false" name="enable" type="int">
+   	<column name="ENABLE" />
+  </property>
+  <property generated="never" lazy="false" name="alternateno" type="java.lang.String">
+   	<column name="ALTERNATE_NO" />
+   </property>
+    <property generated="never" lazy="false" name="age" type="java.lang.String">
+   	<column name="AGE" />
+   </property>
+    <property generated="never" lazy="false" name="gender" type="java.lang.String">
+   	<column name="GENDER" />
+   </property>
+    
+ </class>
+</hibernate-mapping>

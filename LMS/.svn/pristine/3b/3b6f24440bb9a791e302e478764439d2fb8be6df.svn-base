@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.GeneHealthCurationcDataPojo" table="IHP_GEN_HEALTH_CURATION">
+		<id name="record_id" type="java.lang.Integer">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="phenotype" type="java.lang.String">
+			<column name="PHENOTYPE" />
+		</property>
+		<property name="genotype" type="java.lang.Integer">
+			<column name="GENOTYPE" />
+		</property>
+		<property name="gene" type="java.lang.String">
+			<column name="GENE" />
+		</property>
+		  <property name="p_value" type="java.lang.String">
+            <column name="PVALUE" />
+        </property>
+          <property name="risk_allele_maf" type="java.lang.String">
+            <column name="RISKALLELEMAF" />
+        </property>
+          <property name="ci_interval" type="java.lang.String">
+            <column name="CIINTERVAL" />
+        </property>
+          <property name="gene_synonyms" type="java.lang.String">
+            <column name="GENESYNONYMS" />
+        </property>
+          <property name="chromosome_position" type="java.lang.String">
+            <column name="CHROMOSOMEPOSITION" />
+        </property>
+          <property name="cases" type="java.lang.Integer">
+            <column name="CASES" />
+        </property>
+          <property name="controls" type="java.lang.Integer">
+            <column name="CONTROLS" />
+        </property>
+          <property name="population_ethencity" type="java.lang.String">
+            <column name="POPULATIONETHENICITY" />
+        </property>
+          <property name="geno_type_cases" type="java.lang.String">
+            <column name="GENOTYPECASES" />
+        </property>
+          <property name="pmid" type="java.lang.String">
+            <column name="PMID" />
+        </property>
+          <property name="ref_citation" type="java.lang.String">
+            <column name="REFCITATION" />
+        </property>
+          <property name="inference" type="java.lang.String">
+            <column name="INFERENCE" />
+        </property>
+          <property name="journal" type="java.lang.String">
+            <column name="JOURNAL" />
+        </property>
+          <property name="comments" type="java.lang.String">
+            <column name="COMMENTS" />
+        </property>
+         <property name="curated_by" type="java.lang.String">
+            <column name="CURATEDBY" />
+        </property>
+         <property name="qc_one" type="java.lang.String">
+            <column name="QCONE" />
+        </property>
+         <property name="current_date" type="java.util.Date" >
+            <column name="CURATEDDATE" />
+        </property>
+         <property name="first_comment" type="java.lang.String">
+            <column name="FIRSTCOMMENT" />
+        </property>
+         <property name="qc_two" type="java.lang.String">
+            <column name="QCTWO" />
+        </property>
+         <property name="second_comment" type="java.lang.String">
+            <column name="SECONDCOMMENT" />
+        </property>
+        <property name="approved_by" type="java.lang.String">
+            <column name="APPROVEDBY" />
+        </property>
+	  <property name="approved_date" type="java.util.Date" >
+            <column name="APPROVEDDATE" />
+        </property>
+        <property name="rsid" type="java.lang.String" >
+            <column name="RSID" />
+        </property>
+      
+	</class>
+</hibernate-mapping>

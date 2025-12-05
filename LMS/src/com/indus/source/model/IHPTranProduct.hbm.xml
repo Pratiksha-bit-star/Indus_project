@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 4 Jul, 2015 11:30:00 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.model.IHPTranProduct" table="IHP_TRANS_PRODUCT_DETAILS">
+        
+        <id name="trans_recordid" type="int">
+            <column name="TRANS_RECORDID" />
+            <generator class="assigned" />
+        </id>
+        <property name="trackid" type="java.lang.String">
+            <column name="TRACKID" />            
+        </property>       
+        
+        <property name="product_code" type="int">
+            <column name="PRODUCT_CODE" />
+        </property>
+        <property name="promo_code" type="java.lang.String">
+            <column name="PROMO_CODE" />
+        </property>
+        <property name="scheme_id" type="int">
+            <column name="SCHEME_ID" />
+        </property>
+        <property name="scheme_sr_no" type="int">
+            <column name="SCHEME_SR_NO" />
+        </property>
+        <property name="record_id" type="int">
+            <column name="RECORD_ID" />
+        </property>
+        <property name="creation_date" type="java.sql.Timestamp">
+            <column name="CREATION_DATE" />
+        </property>
+        <property name="modified_date" type="java.sql.Timestamp">
+            <column name="MODIFIED_DATE" />
+        </property>
+        <property name="enable" type="int">
+            <column name="ENABLE" />
+        </property>
+        <property name="promo_code_event" type="java.lang.String">
+            <column name="PROMO_CODE_EVENT" />
+        </property>
+        <property name="product_quantity" type="int">
+            <column name="PRODUCT_QUANTITY" />
+        </property>
+        <property name="member_id" type="int">
+            <column name="MEMBER_ID" />
+        </property>
+        <property name="product_name" type="java.lang.String">
+            <column name="PRODUCT_NAME" />
+        </property>
+    </class>
+</hibernate-mapping>

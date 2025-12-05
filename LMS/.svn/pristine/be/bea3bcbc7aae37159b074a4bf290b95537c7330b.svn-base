@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 14, 2014 2:46:46 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+ <class name="com.indus.source.form.HIMS_DLPL" table="IHP_HIMS_DLPL_HIR">
+  	<id name="LAB_NUMBER" type="java.lang.String">
+         <column name="LAB_NUMBER" />
+         <generator class="assigned" />
+    </id>
+  	<property name="AGE"  type="java.lang.String">
+  		<column  name="AGE"/>
+ 	</property>
+	<property  name="P_FIRST_NAME" type="java.lang.String">
+	   <column name="P_FIRST_NAME"/>
+	</property>
+	<property  name="P_MID_NAME"  type="java.lang.String">
+	   <column name="P_MID_NAME"/>
+	</property>
+	<property  name="P_LAST_NAME"  type="java.lang.String">
+	   <column name="P_LAST_NAME"/>
+	</property>
+	<property name="SEX"  type="java.lang.String">
+	 	<column  name="SEX"/>
+	</property>
+	<property name="RANDOM_BLOOD_SUGAR" type="java.lang.Integer">
+	 	<column name="RANDOM_BLOOD_SUGAR"/>
+	</property>
+	<property name="RBS_RANGE" type="java.lang.String">
+	 	<column name="RBS_RANGE"/>
+	</property>
+	<property name="RBS_UNIT"  type="java.lang.String">
+	 	<column  name="RBS_UNIT"/>
+	</property>
+	<property name="CHOLESTEROL_RESULT" type="java.lang.Integer">
+	 	<column name="CHOLESTEROL_RESULT"/>
+	</property>
+	<property name="CHOLESTEROL_RANGE" type="java.lang.String">
+	 	<column name="CHOLESTEROL_RANGE"/>
+	</property>
+	<property name="CHOLESREROL_UNIT"  type="java.lang.String">
+	 	<column  name="CHOLESREROL_UNIT"/>
+	</property>
+	<property name="R_RANDOM_BLOOD_SUGAR"  type="java.lang.String">
+	 	<column  name="R_RANDOM_BLOOD_SUGAR"/>
+	</property>
+	<property name="R_SERUM_CHOLESTROL"  type="java.lang.String">
+	 	<column  name="R_SERUM_CHOLESTROL"/>
+	</property>
+	<property name="P_RECORD_DATE" type="java.util.Date">
+            <column name="P_RECORD_DATE" />
+        </property>
+	<property name="ENABLED" type="java.lang.Boolean">
+	 	<column name="ENABLED"/>
+	</property>
+	 <property name="CREATIONDATE" type="java.util.Date" update="false">
+	 	<column name="CREATIONDATE"/>
+	</property>
+	 <property  name="MODIFIEDDATE" type="java.util.Date">
+	 	<column name="MODIFIEDDATE"/>
+	</property>
+	<property name="CREATEDBY"  type="java.lang.String" update="false">
+	 	<column  name="CREATEDBY"/>
+	</property>
+	<property name="UPDATEDBY"  type="java.lang.String">
+	 	<column  name="UPDATEDBY"/>
+	</property>
+   
+ </class>
+</hibernate-mapping>

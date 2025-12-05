@@ -1,0 +1,113 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 14, 2014 2:46:46 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+ <class name="com.indus.source.form.HIMS_IHP" table="IHP_HIMS_IHP_HIR">
+        <id name="P_ID" type="java.lang.String">
+            <column name="P_ID" />
+           	<generator class="assigned" />
+        </id>
+        <property name="P_NAME" type="java.lang.String">
+            <column name="P_NAME" />
+        </property>
+        
+         <property name="P_ADHAR_ID" type="java.lang.Integer">
+            <column name="P_ADHAR_ID" />
+        </property>
+        
+         <property name="P_VILLAGE_NAME" type="java.lang.String">
+            <column name="P_VILLAGE_NAME" />
+        </property>
+        
+         <property name="P_TAHSIL" type="java.lang.String">
+            <column name="P_TAHSIL" />
+        </property>
+        
+        <property name="P_AGE" type="java.lang.Integer">
+            <column name="P_AGE" />
+        </property>
+        
+        <property name="P_SEX" type="java.lang.String">
+            <column name="P_SEX" />
+        </property>
+        
+        <property name="P_BEHAVE_RISK_FACTOR_ONE" type="java.lang.String">
+            <column name="P_BEHAVE_RISK_FACTOR_ONE" />
+        </property>
+        
+        <property name="P_BEHAVE_RISK_FACTOR_TWO" type="java.lang.String">
+            <column name="P_BEHAVE_RISK_FACTOR_TWO" />
+        </property>
+        
+         <property name="P_BEHAVE_RISK_FACTOR_OIL_SALT" type="java.lang.String">
+            <column name="P_BEHAVE_RISK_FACTOR_OIL_SALT" />
+        </property>
+        
+        <property name="P_BEHAVE_RISK_FACTOR_FOUR" type="java.lang.String">
+            <column name="P_BEHAVE_RISK_FACTOR_FOUR" />
+        </property>
+        
+         <property name="P_HEIGHT" type="java.lang.Float">
+            <column name="P_HEIGHT" />
+        </property>
+        
+        <property name="P_WEIGHT" type="java.lang.Integer">
+            <column name="P_WEIGHT" />
+        </property>
+        
+        <property name="P_BMI" type="java.lang.Float">
+            <column name="P_BMI" />
+        </property>
+        
+        <property name="P_SYSTOLIC_BP" type="java.lang.Integer">
+            <column name="P_SYSTOLIC_BP" />
+        </property>
+        
+         <property name="P_DIASYSTOLIC_BP" type="java.lang.Integer">
+            <column name="P_DIASYSTOLIC_BP" />
+        </property>
+        
+         <property name="R_AGE_RANGE" type="java.lang.String">
+            <column name="R_AGE_RANGE" />
+        </property>
+        
+        <property name="R_BMI" type="java.lang.String">
+            <column name="R_BMI" />
+        </property>
+        
+        <property name="R_SYSTOLIC_BP" type="java.lang.String">
+            <column name="R_SYSTOLIC_BP" />
+        </property>
+        
+         <property name="R_DIASYSTOLIC_BP" type="java.lang.String">
+            <column name="R_DIASYSTOLIC_BP" />
+        </property>
+        
+        <property name="MODIFIED_DATE" type="java.sql.Timestamp">
+            <column name="MODIFIED_DATE" />
+        </property>  
+           
+        <property name="P_RECORD_DATE" type="java.util.Date">
+            <column name="P_RECORD_DATE" />
+        </property>
+        
+       <property name="CREATE_DATE" type="java.util.Date">
+            <column name="CREATE_DATE" />
+        </property>
+        
+        <property name="CREATED_BY" type="java.lang.String">
+            <column name="CREATED_BY" />
+        </property>
+        
+        <property name="UPDATED_BY" type="java.lang.String">
+            <column name="UPDATED_BY" />
+        </property>  
+        <property name="P_CITY" type="java.lang.String">
+            <column name="P_CITY" />
+        </property>
+        <property name="TYPE" type="java.lang.String">
+            <column name="TYPE" />
+        </property>
+    </class>  
+</hibernate-mapping>

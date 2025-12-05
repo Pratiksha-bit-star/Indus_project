@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+                                   
+<hibernate-mapping>
+	<class name="com.indus.source.form.MaUserTrackIHP" table="clients">
+		<id name="RECORD_ID" type="java.lang.Integer">
+			<column name="RECORD_ID"/>
+			<generator class="increment"/>  
+		</id>
+	 	<property name="PHONE_NO" type="java.lang.String">
+            <column name="PHONE_NO" />
+        </property>
+    	<property name="MM_MIDDLE_NAME" type="java.lang.String">
+            <column name="MM_MIDDLE_NAME" />
+        </property>
+        <property name="MM_LAST_NAME" type="java.lang.String">
+            <column name="MM_LAST_NAME" />
+        </property>
+   		<property name="MM_FIRST_NAME" type="java.lang.String">
+            <column name="MM_FIRST_NAME" />
+        </property>
+         <property name="MEMBER_ID" type="java.lang.Integer">
+            <column name="MEMBER_ID" />
+        </property>
+         
+         <property name="LOGGEDIN_TIME" type="java.sql.Timestamp">
+            <column name="LOGGEDIN_TIME" />
+        </property>
+   	</class>	
+</hibernate-mapping>

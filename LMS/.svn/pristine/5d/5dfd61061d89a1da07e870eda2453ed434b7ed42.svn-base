@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+                                   
+<hibernate-mapping>
+	<class name="com.indus.source.form.AtomReport" table="IHP_ATOMIVRRECORDS">
+		<id name="REC_ID" type="int">
+			<column name="REC_ID"/>
+		</id>
+		<property generated="never" lazy="false" name="TXN_ID" type="java.lang.String">
+   			<column name="TXN_ID"/>
+  		</property>
+  		<property generated="never" lazy="false" name="ATOM_TXN_ID" type="java.lang.String">
+   			<column name="ATOM_TXN_ID"/>
+  		</property>
+  		<property generated="never" lazy="false" name="RESERVATION_ID" type="java.lang.String">
+   			<column name="RESERVATION_ID"/>
+  		</property>
+  		<property generated="never" lazy="false" name="HOTEL_ID" type="java.lang.String">
+   			<column name="HOTEL_ID"/>
+  		</property>
+  		<property generated="never" lazy="false" name="CALLER_ID" type="java.lang.String">
+   			<column name="CALLER_ID"/>
+  		</property>
+  		<property generated="never" lazy="false" name="CALL_TYPE" type="java.lang.String">
+   			<column name="CALL_TYPE"/>
+  		</property>
+  		<property generated="never" lazy="false" name="PAYMENT_TYPE" type="java.lang.String">
+   			<column name="PAYMENT_TYPE"/>
+  		</property>
+  		<property generated="never" lazy="false" name="CARD_NUMBER" type="java.lang.String">
+   			<column name="CARD_NUMBER"/>
+  		</property>
+  		<property generated="never" lazy="false" name="AMOUNT" type="java.lang.String">
+   			<column name="AMOUNT"/>
+  		</property>
+  		<property generated="never" lazy="false" name="TXN_DATETIME" type="java.util.Date">
+   			<column name="TXN_DATETIME"/>
+  		</property>
+  		<property generated="never" lazy="false" name="TXN_STATUS" type="java.lang.String">
+   			<column name="TXN_STATUS"/>
+  		</property>
+  		<property generated="never" lazy="false" name="REASON" type="java.lang.String">
+   			<column name="REASON"/>
+  		</property>
+  		<property generated="never" lazy="false" name="CHANNEL_TYPE" type="java.lang.String">
+   			<column name="CHANNEL_TYPE"/>
+  		</property>
+  		<property generated="never" lazy="false" name="PG_TXN_ID" type="java.lang.String">
+   			<column name="PG_TXN_ID"/>
+  		</property>
+  		<property generated="never" lazy="false" name="AUTH_CODE" type="java.lang.String">
+   			<column name="AUTH_CODE"/>
+  		</property>
+  		<property generated="never" lazy="false" name="INSERTDATETIME" type="java.lang.String">
+   			<column name="INSERTDATETIME"/>
+  		</property>
+  		
+	</class>	
+</hibernate-mapping>

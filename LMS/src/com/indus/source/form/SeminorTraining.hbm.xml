@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+                                   
+<hibernate-mapping>
+	<class name="com.indus.source.form.SeminorTraining" table="ID_MKT_ATTENDEES">
+		<id name="Ma_Req_Id" type="java.lang.Integer">
+			<column name="MA_REQ_ID"/>
+			<generator class="increment"/>  
+		</id>
+		<property name="Ma_Slip_No" type="java.lang.String">
+            <column name="MA_SLIP_NO" />
+        </property>
+	 	<property name="Ma_Sem_Guest_Name" type="java.lang.String">
+            <column name="MA_SEM_GUEST_NAME" />
+        </property>
+        <property name="Ma_Guest_Cellno" type="java.lang.String">
+            <column name="MA_GUEST_CELLNO" />
+        </property>
+        <property name="Ma_Guest_Addr" type="java.lang.String">
+            <column name="MA_GUEST_ADDR" />
+        </property>
+        <property name="Ma_Guest_Pincode" type="java.lang.Integer">
+            <column name="MA_GUEST_PINCODE" />
+        </property>
+        <property name="Ma_Guest_Emailid" type="java.lang.String">
+            <column name="MA_GUEST_EMAILID" />
+        </property>
+        <property name="Ma_Sponsor_Id" type="java.lang.Integer">
+            <column name="MA_SPONSOR_ID" />
+        </property>
+        <property name="Ma_Member_Id" type="java.lang.Integer">
+            <column name="MA_MEMBER_ID" />
+        </property>
+         <property name="Ma_Guest_First_Name" type="java.lang.String">
+            <column name="MA_GUEST_FIRST_NAME" />
+        </property>
+         <property name="Ma_Guest_Middle_Name" type="java.lang.String">
+            <column name="MA_GUEST_MIDDLE_NAME" />
+        </property>
+         <property name="Ma_Guest_Last_Name" type="java.lang.String">
+            <column name="MA_GUEST_LAST_NAME" />
+        </property>
+         <property name="Ma_Sem_Attended" type="java.lang.String">
+            <column name="MA_SEM_ATTENDED" />
+        </property>
+         <property name="Ma_Guest_Status" type="java.lang.String">
+            <column name="MA_GUEST_STATUS" />
+        </property>
+         <property name="Ma_Source" type="java.lang.String">
+            <column name="MA_SOURCE" />
+        </property>
+         <property name="Ma_Update_Source" type="java.lang.String">
+            <column name="MA_UPDATE_SOURCE" />
+        </property>
+        <property name="Ma_Next_Followup_Time" type="java.sql.Date">
+            <column name="MA_NEXT_FOLLOWUP_TIME" />
+        </property>
+         
+   	</class>	
+</hibernate-mapping>

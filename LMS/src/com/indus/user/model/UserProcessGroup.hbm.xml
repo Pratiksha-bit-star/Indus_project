@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 29, 2014 10:25:04 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.user.model.UserProcessGroup" table="IHP_USERGROUP">
+        <id name="recordid" type="int">
+            <column name="USRGRP_RECORD_ID" />
+            <generator class="increment" />
+        </id>
+        <property name="userGroupDesc" type="java.lang.String">
+            <column name="USER_GROUP_NAME" />
+        </property> 
+        
+         <property name="userName" type="java.lang.String">
+            <column name="USER_NAME" />
+        </property> 
+        
+         <property name="enabled" type="boolean">
+            <column name="STATUS" default="1"/>
+        </property> 
+
+    </class>
+</hibernate-mapping>

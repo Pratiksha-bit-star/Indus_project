@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+ <class name="com.indus.source.form.IhpInfomail" table="IHP_INFOMAIL" mutable="false">
+  <id name="record_id" type="int">
+   <column name="RECORD_ID"/>
+	    <generator class="sequence">
+	    <param name="sequence">mail_seq</param>
+	    </generator>
+  </id>
+  <property generated="never" lazy="false" name="currentDate" type="java.util.Date">
+   <column name="CURRENT_DATE"/>
+  </property>
+  <property generated="never" lazy="false" name="mailDate" not-null="true" type="java.util.Date">
+   <column default="NA" name="MAIL_DATE"/>
+  </property>
+  <property generated="never" lazy="false" name="ccmessage" not-null="true" type="org.hibernate.type.StringClobType">
+   <column default="NA" name="CC_MESSAGE"/>
+  </property>
+  <property generated="never" lazy="false" name="subjectmessage" type="java.lang.String">
+   <column name="SUBJECT_MESSAGE"/>
+  </property>
+  <property generated="never" lazy="false" name="emailmessage" type="org.hibernate.type.StringClobType">
+   <column name="EMAIL_MESSAGE"/>
+  </property>
+  <property generated="never" lazy="false" name="frommessage" type="java.lang.String">
+   <column name="FROM_MESSAGE"/>
+  </property> 
+  <property name="enabled" type="boolean">
+   <column name="ENABLE" default="1"/>
+  </property> 
+  <property generated="never" lazy="false" name="tomessage" not-null="true" type="org.hibernate.type.StringClobType">
+   <column default="NA" name="TO_MESSAGE"/>
+  </property>
+   <property generated="never" lazy="false" name="receviedfrom" type="java.lang.String">
+   <column name="RECEVIED_DATE"/>
+  </property> 
+  <property lazy="false" name="source" type="java.lang.String">
+   <column name="SOURCE"/>
+  </property> 
+  <property lazy="false" name="mailType" type="java.lang.String">
+   <column name="INTERNAL_EXTERNAL"/>
+  </property> 
+ </class>
+</hibernate-mapping>

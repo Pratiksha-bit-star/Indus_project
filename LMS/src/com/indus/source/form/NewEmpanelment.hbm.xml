@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+<class name="com.indus.source.form.HctCreateLead" table="HctCreateLead">
+<id name="record_id" type="string">
+<column name="Record_Id" />
+<generator class="increment" />
+</id>
+<property name="Patient_Name" column="Patient_Name" type="string"/>
+<property name="Middle_Name" column="Middle_Name" type="string"/>
+<property name="Last_Name" column="Last_Name" type="string"/>
+<property name="Treatment_Requirement" column="Treatment_Requirement" type="string" />
+<property name="EDD" column="EDD" type="string" />
+<property name="Country" column="Country" type="string" />
+<property name="State_Name" column="State_Name" type="string" />
+<property name="City" column="City" type="string" />
+<property name="lead_datename" column="lead_datename" type="string" />
+<property name="Insurance_Name" column="Insurance_Name" type="string" />
+<property name="Approximate_Cost" column="Approximate_Cost" type="big_decimal" />
+<property name="Email" column="Email" type="string" />
+<property name="Orgnizarion_Name" column="Orgnizarion_Name" type="string" />
+<property name="Query" column="Query" type="string" />
+<property name="Contact_No" column="Contact_No" type="string" />
+</class>
+</hibernate-mapping>
+ 

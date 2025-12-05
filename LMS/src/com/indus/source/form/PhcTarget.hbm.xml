@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 29 Aug, 2015 4:09:25 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.PhcTarget" table="IHP_PHC_TARGET">
+        <id name="record_id" type="int">
+            <column name="RECORD_ID" />
+            <generator class="increment" />
+        </id>
+        <property name="presentations" type="int">
+            <column name="PRESENTATIONS" />
+        </property>
+        <property name="clinicalcamps" type="int">
+            <column name="CLINICALCAMPS" />
+        </property>
+        <property name="seminars" type="int">
+            <column name="SEMINARS" />
+        </property>
+        <property name="naturalmarket" type="int">
+            <column name="NATURAL_MARKET" />
+        </property>
+        <property name="seminarattendee" type="int">
+            <column name="SEMINAR_ATTENDEE" />
+        </property>
+        <property name="coldcall" type="int">
+            <column name="COLDCALL" />
+        </property>
+        <property name="coveringphc" type="int">
+            <column name="COVERING_PHC" />
+        </property>
+        <property name="traineeattendance" type="int">
+            <column name="TRAINEE_ATTENDANCE" />
+        </property>
+        <property name="starperformer" type="int">
+            <column name="STARPERFORMER" />
+        </property>
+        <property name="current_date" type="java.util.Date">
+            <column name="CURRENT_DATE" />
+        </property>
+        <property name="enable" type="boolean">
+            <column name="STATUS" />
+        </property>
+        <property name="username" type="java.lang.String">
+            <column name="USER_NAME" />
+        </property>
+    </class>
+</hibernate-mapping>

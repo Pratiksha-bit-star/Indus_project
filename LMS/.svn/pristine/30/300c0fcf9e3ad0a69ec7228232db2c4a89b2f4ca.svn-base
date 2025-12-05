@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 8 Oct, 2015 11:17:14 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.phc.process.Phc_Register_Feedback" table="IHP_PHC_REGISTER_FOLLOWUP" lazy="true">
+        <id name="feedback_id" type="java.lang.Integer">
+            <column name="FEEDBACK_ID" />
+            <generator class="sequence" >
+            <param name="sequence">phc_feedback_seq</param> 
+            </generator>
+        </id>
+      
+        <property name="lead_status" type="java.lang.String">
+            <column name="STATUS" />
+        </property>
+        
+          <property name="activity_source" type="java.lang.String">
+            <column name="activity_source" />
+        </property>
+       
+        <property name="followup_type" type="java.lang.String">
+            <column name="FOLLOWUP_TYPE" />
+        </property>
+       
+        <property name="closerremark" type="text">
+            <column name="CLOSERREMARK" />
+        </property>
+        <property name="followdate" type="java.util.Date">
+            <column name="NEXT_FOLLOWUP_DATE" />
+        </property>
+        
+        <property name="currentdate" type="java.util.Date">
+            <column name="CURRENTDATE" />
+        </property>
+        
+         <property name="created_by" type="java.lang.String">
+            <column name="CREATED_BY" />
+        </property>     
+        <property name="activityid" type="java.lang.String">
+            <column name="ACTIVITY_ID" />
+        </property>
+        <many-to-one name="registrationPhc" class="com.indus.phc.process.RegistrationPhc" outer-join="true" index="IDX_PHC_ID_ON_PHC_REG_FOL">
+            <column name="REGISTRATION_PHC_ID" />
+        </many-to-one>
+         <property name="attendedDATETIME" type="java.util.Date">
+            <column name="ATTENDED_DATE" />
+        </property>
+        <property name="next_followup_type" type="java.lang.String">
+            <column name="NEXT_FOLLOWUP_TYPE" />
+        </property>
+        <property name="attachment" type="java.lang.String">
+            <column name="ATTACHMENT" />
+        </property>
+    </class>
+</hibernate-mapping>

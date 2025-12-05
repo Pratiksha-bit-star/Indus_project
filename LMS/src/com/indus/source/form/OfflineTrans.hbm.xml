@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.indus.source.form.OfflineTrans" table="IHP_OFFLINETRANRECORDS">
+		<id name="RECORD_ID" type="int">
+			<column name="RECORD_ID" />
+		</id>
+		<property generated="never" lazy="false" name="NAME" type="java.lang.String">
+			<column name="NAME" />
+		</property>
+		<property generated="never" lazy="false" name="AMOUNT" type="java.lang.String">
+			<column name="AMOUNT" />
+		</property>
+		<property generated="never" lazy="false" name="PAYMENT_MODE" type="java.lang.String">
+			<column name="PAYMENT_MODE" />
+		</property>
+		<property generated="never" lazy="false" name="USER_REF" type="java.lang.String">
+			<column name="USER_REF" />
+		</property>
+		<property generated="never" lazy="false" name="MERCHANT_ID" type="java.lang.String">
+			<column name="MERCHANT_ID" />
+		</property>
+		<property generated="never" lazy="false" name="TXN_DATETIME" type="java.util.Date">
+			<column name="TXN_DATETIME" />
+		</property>
+		<property generated="never" lazy="false" name="CARD_NO" type="java.lang.String">
+			<column name="CARD_NO" />
+		</property>
+		<property generated="never" lazy="false" name="REF_NO" type="java.lang.String">
+			<column name="REF_NO" />
+		</property>
+		<property generated="never" lazy="false" name="CHARGE_SLIP" type="java.lang.String">
+			<column name="CHARGE_SLIP" />
+		</property>
+		<property generated="never" lazy="false" name="TERMINAL_ID" type="java.lang.String">
+			<column name="TERMINAL_ID" />
+		</property>
+		<property generated="never" lazy="false" name="RECEIPT_NO" type="java.lang.String">
+			<column name="RECEIPT_NO" />
+		</property>
+		<property generated="never" lazy="false" name="INSERTDATETIME" type="java.lang.String">
+			<column name="INSERTDATETIME" />
+		</property>
+		<property generated="never" lazy="false" name="CUSTOMER_CONTACT" type="java.lang.String">
+			<column name="CUSTOMER_CONTACT" />
+		</property>
+		<property generated="never" lazy="false" name="AUTH_CODE" type="java.lang.String">
+			<column name="AUTH_CODE" />
+		</property>
+		<property generated="never" lazy="false" name="STATUS" type="java.lang.String">
+			<column name="STATUS" />
+		</property>
+		<property generated="never" lazy="false" name="TRAN_ID" type="java.lang.String">
+			<column name="TRAN_ID" />
+		</property>
+	</class>
+</hibernate-mapping>

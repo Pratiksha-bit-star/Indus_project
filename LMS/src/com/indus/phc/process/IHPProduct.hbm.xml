@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 14 Sep, 2015 12:37:15 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>    
+    <class name="com.indus.phc.process.IHPProduct" table="IHP_PRODUCT">
+       
+         <id name="record_id" type="java.lang.Integer">
+   <column name="RECORD_ID"/>
+	    <generator class="sequence">	   
+	   <param name="sequence">IHP_PRODUCT_SEQ</param>
+	    </generator>
+  </id>
+        
+        <property name="product_name" type="java.lang.String">
+            <column name="PRODUCT_NAME" />
+        </property>
+        <property name="product_price" type="java.lang.String">
+            <column name="PRODUCT_PRISE" />
+        </property>
+        
+        <property name="product_type" type="java.lang.String">
+            <column name="PRODUCT_TYPE" />
+        </property>
+        
+        <property name="sale_type" type="java.lang.String">
+            <column name="SALE_TYPE" />
+        </property>
+     
+        
+        <property name="enable" type="java.lang.Boolean">
+            <column name="STATUS" />
+        </property>                
+        
+        
+        <property name="type" type="java.lang.String">
+            <column name="TYPE" />
+        </property>      
+        <property name="creationDate" type="java.util.Date" update="false">
+            <column name="CURRENT_DATE" />
+        </property>
+           <property name="modifiedDate" type="java.util.Date" update="false"> 
+            <column name="MODIFIED_DATE" />
+        </property>
+
+
+    </class>
+</hibernate-mapping>

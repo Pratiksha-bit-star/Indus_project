@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 12 Oct, 2015 4:32:38 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.phc.process.Activity" table="IHP_PHC_ACTIVITIES">
+        <id name="record_id" type="java.lang.Integer">
+            <column name="RECORD_ID" />
+            <generator class="sequence">
+            <param name="sequence">phc_activity_seq</param>
+            </generator>
+        </id>
+        <property name="activitytype" type="java.lang.String">
+            <column name="ACTIVITY_TYPE" />
+        </property>
+        <property name="location" type="java.lang.String">
+            <column name="LOCATION" />
+        </property>
+        <property name="organiser_bde" type="java.lang.String">
+            <column name="ORGANISER_BDE" />
+        </property>
+        <property name="guestscount" type="java.lang.Integer">
+            <column name="GUESTS_COUNT" />
+        </property>
+        <property name="activity_name" type="java.lang.String">
+            <column name="ACTIVITY_NAME" />
+        </property>
+        <property name="creation_datetime" type="java.util.Date" update="false">
+            <column name="CREATION_DATETIME" />
+        </property>   
+        <property name="activity_date" type="java.util.Date">
+            <column name="ACTIVITY_DATE" />
+        </property>
+        <property name="created_by" type="java.lang.String">
+            <column name="CREATED_BY" />
+        </property>       
+        <property name="group_location" type="java.lang.String">
+            <column name="GROUP_LOCATION" />
+        </property>       
+        <property name="cityname" type="java.lang.String">
+            <column name="CITY" />
+        </property>           
+        <property name="activityid" type="java.lang.String">
+            <column name="ACTIVITY_ID" />
+        </property>    
+        <property name="modifiedDate" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property> 
+        <property name="enable" type="java.lang.Boolean">
+            <column name="ENABLE"/>
+        </property>            
+       <property name="assignedTo" type="java.lang.String">
+            <column name="ASSIGNED_TO" />
+        </property> 
+        <filter name="ASSIGNED_TO" condition="ASSIGNED_TO IN(:assignedTo)"></filter>
+        
+    </class>
+    
+    <filter-def name="ASSIGNED_TO">
+    <filter-param name="assigned_to" type="java.lang.String"/>
+    </filter-def>
+    
+</hibernate-mapping>

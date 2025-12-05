@@ -1,0 +1,157 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 14, 2014 2:46:46 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+ <class name="com.indus.source.form.Source" table="SUBSCRIBER_CONTACT_DETAILS">
+  <id name="RECORDID" type="int">
+   <column name="RECORD_ID"/>
+	    <generator class="sequence">
+	     <param name="sequence">LP_SUBSCRIBER_seq</param>   
+	   <!--    <param name="sequence">LPS_SUBSCRIBER_SEQ</param>     -->
+	    </generator>
+  </id>
+
+  <property generated="never" lazy="false" name="EMAIL_ID" type="java.lang.String">
+   <column name="EMAIL_ID"/>
+  </property>
+  <property generated="never" lazy="false" name="REQUESTDATETIME" type="java.util.Date">
+   <column name="REQUESTDATETIME"/>
+  </property>
+  <property generated="never" lazy="false" name="CITY" not-null="true" type="java.lang.String">
+   <column default="NA" name="CITY"/>
+  </property>
+  <property generated="never" lazy="false" name="inquiryType" not-null="true" type="java.lang.String">
+   <column default="NA" name="INQUIRY_TYPE"/>
+  </property>
+  <property generated="never" lazy="false" name="CONTACT_NO" type="java.lang.String">
+   <column name="CONTACT_NO"/>
+  </property>
+  <property generated="never" lazy="false" name="QUERY" type="java.lang.String">
+   <column name="QUERY"/>
+  </property>
+  <property generated="never" lazy="false" name="FULL_NAME" type="java.lang.String">
+   <column name="FULL_NAME"/>
+  </property>
+  <property generated="never" lazy="false" name="SOURCE_LANDINGPAGE" type="java.lang.String">
+   <column name="SOURCE_LANDINGPAGE"/>
+  </property>
+  <property generated="never" lazy="false" name="REFERER" type="java.lang.String">
+   <column name="REFERER"/>
+  </property> 
+  <property generated="never" lazy="false" name="age" type="java.lang.String">
+   <column name="AGE"/>
+  </property> 
+  <property generated="never" lazy="false" name="gender" type="java.lang.String">
+   <column name="GENDER"/>
+  </property> 
+  <property name="enabled" type="boolean">
+   <column name="ENABLE" default="1"/>
+  </property> 
+  <property generated="never" lazy="false" name="source" not-null="true" type="java.lang.String">
+   <column default="NA" name="SOURCE"/>
+  </property>
+    <property lazy="false" name="sourceThrough" not-null="true" type="java.lang.String">
+   <column default="NA" name="SOURCE_THROUGH"/>
+  </property>
+   <property lazy="false" name="createdBy" not-null="true" type="java.lang.String">
+   <column default="NA" name="CREATED_BY"/>
+  </property>
+  <property lazy="false" name="utm_source" not-null="true" type="java.lang.String">
+   <column default="NA" name="UTM_SOURCE"/>
+  </property>
+   <property lazy="false" name="utm_medium" not-null="true" type="java.lang.String">
+   <column default="NA" name="UTM_MEDIUM"/>
+  </property>
+   <property lazy="false" name="utm_campaign" not-null="true" type="java.lang.String">
+   <column default="NA" name="UTM_CAMPAIGN"/>
+  </property>
+   <property lazy="false" name="utm_term" not-null="true" type="java.lang.String">
+   <column default="NA" name="UTM_TERM"/>
+  </property>
+  <property lazy="false" name="utm_group" not-null="true" type="java.lang.String">
+   <column default="NA" name="UTM_GROUP"/>
+  </property>
+   <property lazy="false" name="utm_device" not-null="true" type="java.lang.String">
+   <column default="NA" name="UTM_DEVICE"/>
+  </property>
+     <property lazy="false" name="otp" not-null="true" type="java.lang.String">
+   <column name="OTP"/>
+  </property>
+  <property lazy="false" name="otpv" not-null="true" type="java.lang.String">
+   <column default="NA" name="OTPV"/>
+  </property>  
+   <property generated="never" lazy="false" name="companyname" type="java.lang.String">
+   	<column name="COMPANY_NAME" />
+   </property>
+   <property generated="never" lazy="false" name="no_emp" type="java.lang.String">
+   	<column name="NO_OF_EMP" />
+   </property>
+   <property generated="never" lazy="false" name="designation" type="java.lang.String">
+   	<column name="DESIGNATION" />
+   </property>
+    <property generated="never" lazy="false" name="ip" type="java.lang.String">
+   	<column name="IP" />
+   </property>
+    <property generated="never" lazy="false" name="countryCode" type="java.lang.String">
+   <column name="COUNTRY_CODE"/>
+  </property>
+  <property generated="never" lazy="false" name="height" type="java.lang.String">
+   <column name="HEIGHT"/>
+  </property>
+  <property generated="never" lazy="false" name="weight" type="java.lang.String">
+   <column name="WEIGHT"/>
+  </property>
+  <property generated="never" lazy="false" name="bmi" type="java.lang.String">
+   <column name="BMI"/>
+  </property>
+  <property generated="never" lazy="false" name="checkupCity" type="java.lang.String">
+   <column name="CHECKUP_CITY"/>
+  </property> 
+  <property generated="never" lazy="false" name="drinking" type="java.lang.String">
+   <column name="DRINKING"/>
+  </property> 
+  <property generated="never" lazy="false" name="exercise" type="java.lang.String">
+   <column name="EXERCISE"/>
+  </property> 
+  <property generated="never" lazy="false" name="smoking" type="java.lang.String">
+   <column name="SMOKING"/>
+  </property> 
+  <property generated="never" lazy="false" name="corporate_email" type="java.lang.String">
+   <column name="CORPORATE_EMIAL"/>
+  </property> 
+     <property generated="never" lazy="false" name="covid_19_result" type="java.lang.String">
+   <column name="COVID_19_RESULT"/>
+  </property> 
+  <property generated="never" lazy="false" name="PINCODE" type="java.lang.String">
+   <column name="PINCODE"/>
+  </property>
+  <property generated="never" lazy="false" name="SLOT" type="java.lang.String">
+   <column name="SLOT"/>
+  </property>
+  <property generated="never" lazy="false" name="BOOKING_DATE" type="java.lang.String">
+   <column name="BOOKING_DATE"/>
+  </property>
+  <property generated="never" lazy="false" name="ADDRESS" type="java.lang.String">
+   <column name="ADDRESS"/>
+  </property> 
+   <property generated="never" lazy="false" name="HEALTH_CARE_TYPE" type="java.lang.String">
+   <column name="HEALTH_CARE_TYPE"/>
+  </property>
+  <property generated="never" lazy="false" name="TREATMENT_COUNTRY" type="java.lang.String">
+   <column name="TREATMENT_COUNTRY"/>
+  </property>
+  <property generated="never" lazy="false" name="COUNTRY_OF_RESIDENCE" type="java.lang.String">
+   <column name="COUNTRY_OF_RESIDENCE"/>
+  </property>
+  <property generated="never" lazy="false" name="PAYMENT_TYPE" type="java.lang.String">
+   <column name="PAYMENT_TYPE"/>
+  </property>
+   <property generated="never" lazy="false" name="MEMBER_ID" type="java.lang.String">
+   <column name="MEMBER_ID"/>
+  </property>
+   <property generated="never" lazy="false" name="SENT_CONTACT_REQ" type="java.lang.String">
+   <column name="SENT_CONTACT_REQ"/>
+  </property>
+ </class>
+</hibernate-mapping>

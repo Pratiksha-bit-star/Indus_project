@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 29, 2014 10:25:04 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.user.model.URLGroupHome" table="IHP_URLGROUP_HM">
+		<id name="recordid" type="int">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="urlGroup" type="java.lang.String">
+			<column name="URL_GROUP" />
+		</property>
+		<property name="homeURL" type="java.lang.String">
+			<column name="HOME_URL" />
+		</property>
+		<property name="preference" type="int">
+			<column name="preference" />
+		</property>
+		<property name="enabled" type="boolean">
+			<column name="ENABLE" />
+		</property>
+	</class>
+</hibernate-mapping>

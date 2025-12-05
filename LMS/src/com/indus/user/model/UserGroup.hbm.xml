@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 29, 2014 10:25:04 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.user.model.UserGroup" table="IHP_USERGROUP">
+        <id name="userGroupId" type="int">
+            <column name="USRGRP_RECORD_ID" />
+            <generator class="increment" />
+        </id>
+        <property name="userGroupName" type="java.lang.String" unique="true">
+            <column name="USER_GROUP_NAME" />
+        </property>
+        <property name="userName" type="java.lang.String" unique="true">
+            <column name="USER_NAME" />
+        </property>
+    </class>
+</hibernate-mapping>

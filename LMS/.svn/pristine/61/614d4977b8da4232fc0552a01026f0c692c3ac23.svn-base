@@ -1,0 +1,106 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 29 Sep, 2015 6:00:46 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.MswipeTransactionReport" table="IHP_MSWIPE_TRANSACTION">
+              
+        <id name="record_id" type="java.lang.Integer">
+            <column name="RECORD_ID" />
+            <generator class="assigned" />
+        </id>
+        <property name="mid" type="java.lang.String">
+            <column name="MID" />
+        </property>
+        <property name="transaction_date" type="timestamp">
+            <column name="TRANSACTION_DATE" />
+        </property>
+        <property name="creation_date" type="timestamp">
+            <column name="CREATION_DATE" />
+        </property>
+        <property name="tid" type="java.lang.String">
+            <column name="TID" />
+        </property>
+        <property name="amt" type="java.lang.Integer">
+            <column name="AMT" />
+        </property>
+        <property name="card_number" type="java.lang.String">
+            <column name="CARD_NUMBER" />
+        </property>
+        <property name="message" type="java.lang.String">
+            <column name="MESSAGE" />
+        </property>
+        <property name="auth_no" type="java.lang.String">
+            <column name="AUTH_NO" />
+        </property>
+        <property name="rr_no" type="java.lang.String">
+            <column name="RR_NO" />
+        </property>
+        <property name="batch_no" type="java.lang.String">
+            <column name="BATCH_NO" />
+        </property>
+        <property name="cc_dd" type="java.lang.String">
+            <column name="CC_DD" />
+        </property>
+        <property name="merchant_name" type="java.lang.String">
+            <column name="MERCHANT_NAME" />
+        </property>
+        <property name="merchant_city" type="java.lang.String">
+            <column name="MERCHANT_CITY" />
+        </property>
+        <property name="merchant_mobile" type="java.lang.String">
+            <column name="MERCHANT_MOBILE" />
+        </property>
+        <property name="type" type="java.lang.String">
+            <column name="TYPE" />
+        </property>
+        <property name="total_transaction" type="java.lang.String">
+            <column name="TOTAL_TRANSACTION" />
+        </property>
+        <property name="notes" type="java.lang.String">
+            <column name="NOTES" />
+        </property>
+        <property name="sale_type" type="java.lang.String">
+            <column name="SALE_TYPE" />
+        </property>
+        <property name="product_type" type="java.lang.String">
+            <column name="PRODUCT_TYPE" />
+        </property>
+        <property name="application_no" type="java.lang.String">
+            <column name="APPLICATION_NO" />
+        </property>
+        <property name="customer_name" type="java.lang.String">
+            <column name="CUSTOMER_NAME" />
+        </property>
+        <property name="transaction_type" type="java.lang.String">
+            <column name="TRANSACTION_TYPE" />
+        </property>
+          <property name="rid" type="java.lang.String">
+            <column name="RID" />
+        </property>
+        <property name="longitude" type="java.lang.Float">
+            <column name="LONGITUDE" />
+        </property>
+        <property name="latitude" type="java.lang.Float">
+            <column name="LATITUDE" />
+        </property>
+        <property name="address" type="java.lang.Float">
+            <column name="ADDRESS" />
+        </property>
+         <property name="area" type="java.lang.Float">
+            <column name="AREA" />
+        </property>
+         <property name="city" type="java.lang.Float">
+            <column name="CITY" />
+        </property>
+        <property name="state" type="java.lang.Float">
+            <column name="STATE" />
+        </property>
+         <property name="country" type="java.lang.Float">
+            <column name="COUNTRY" />
+        </property>
+        <property name="pincode" type="java.lang.Float">
+            <column name="PINCODE" />
+        </property>
+    </class>
+</hibernate-mapping>

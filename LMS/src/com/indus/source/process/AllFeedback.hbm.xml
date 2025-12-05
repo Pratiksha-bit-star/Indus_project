@@ -1,0 +1,233 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 9, 2014 12:57:42 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+ <class name="com.indus.source.process.AllFeedback" table="LEAD_ALLSOURCE_FEEDBACK">
+  
+  <id name="feedbackid" type="int" unsaved-value="0">
+   <column name="FEEDBACK_ID"/>
+   <generator class="sequence">
+   <param name="sequence">Allsource_seq</param>  
+   </generator>
+  </id>
+    
+    <many-to-one cascade="all" class="com.indus.source.process.AllLead"
+   column="RECORD_ID" name="AllLead" not-null="true" unique="true"/>
+    <!--   <one-to-one cascade="save-update" class="com.indus.contact.process.LEADPROC" name="leadproc" />          -->
+   
+   <!-- <list name="allLead" table="com.indus.contact.process.AllLead" inverse="false" cascade="all">
+   <key column="RECORD_ID"></key>
+   <list-index column="RECORD_ID">
+   
+   </list-index>
+   <one-to-many class="com.indus.contact.process.AllLead"/>
+   </list> -->
+   
+   <!--  <property generated="never" lazy="false" name="recordid" type="int">
+   <column name="RECORD_ID"/>
+  </property>    -->            
+  <property generated="never" lazy="false" name="status" type="java.lang.String">
+   <column name="STATUS"/>
+  </property>
+  <property generated="never" lazy="false" name="substatus" type="java.lang.String">
+   <column name="CURRENT_STATUS"/>
+  </property>
+  <property generated="never" lazy="false" name="sourth" type="java.lang.String">
+   <column name="SOURCE_THROUGH"/>
+  </property>
+  <property generated="never" lazy="false" name="area" type="java.lang.String">
+   <column name="AREA"/>
+  </property>
+  <property generated="never" lazy="false" name="closerremark" type="java.sql.Clob">
+   <column name="FEEDBACK" />
+  </property>
+  <property generated="never" lazy="false" name="followdate" type="java.sql.Timestamp">
+   <column name="FOLLOWUP_DATES"/>
+  </property>
+   <property generated="never" lazy="false" name="Quote_send_date" type="java.sql.Timestamp">
+   <column name="Quote_send_date"/>
+  </property>
+  <property generated="never" lazy="false" name="openclosed" type="java.lang.String">
+   <column name="OPENCLOSED"/>
+  </property>
+  <property generated="never" lazy="false" name="validinvalid" type="java.lang.String">
+   <column name="VALID_INVALID"/>
+  </property>  
+  <property name="currentdate" type="java.sql.Timestamp">
+  <column name="CURRENT_DATE"></column>
+  </property>
+    <property name="updatedBy" type="java.lang.String">
+  <column name="UPDATED_BY"></column>
+  </property>
+   <property generated="never" lazy="false" name="validinreason" type="java.lang.String">
+   	<column name="VALIIN_REASON" />
+   </property>
+     <property generated="never" lazy="false" name="pkg_pitched" type="java.lang.String">
+   	<column name="PKG_PITCHED" />
+   </property>	
+   <property name="s_100_ML" type="java.lang.Integer">
+   	<column name="SANITIZER_100_ML" />
+    </property>
+    <property name="s_200_ML" type="java.lang.Integer">
+   	<column name="SANITIZER_200_ML" />
+    </property>
+    <property name="s_500_ML" type="java.lang.Integer">
+   	<column name="SANITIZER_500_ML" />
+    </property>
+    <property name="s_1_LTS" type="java.lang.Integer">
+   	<column name="SANITIZER_1_LTS" />
+    </property>
+    <property name="s_5_LTS" type="java.lang.Integer">
+   	<column name="SANITIZER_5_LTS" />
+    </property>
+    <property name="s_10_LTS" type="java.lang.Integer">
+   	<column name="SANITIZER_10_LTS" />
+    </property>
+    <property name="total_box_qty" type="java.lang.Integer">
+   	<column name="Total_SANITIZER_Box_Qty" />
+    </property>    
+   <property generated="never" lazy="false" name="department" type="java.lang.String">
+   	<column name="DEPARTMENT" />
+   </property>
+   <property name="creationdate" type="java.sql.Timestamp" update="false">
+   	<column name="CREATE_DATE" />
+   </property>
+   <property name="followup_type" type="java.lang.String">
+   	<column name="FOLLOWUP_TYPE" />
+   	</property>
+   	<property name="enquiryStatus" type="java.lang.String">
+   	<column name="ENQUIRYSTATUS" />
+    </property>
+    <property name="completion_percent" type="java.lang.Integer">
+   	<column name="COMPLETION_PERCENT" />
+    </property>
+    <property name="statusreason" type="java.lang.String">
+   	<column name="STATUS_REASON" />
+    </property>
+    <property generated="never" lazy="false" name="renewaldate" type="java.sql.Timestamp">
+    <column name="RENEWAL_DATE"/>
+    </property>
+     <property generated="never" lazy="false" name="product" type="java.lang.String">
+   	<column name="CORPORATE_PRODUCT" />
+   </property>
+   <property generated="never" lazy="false" name="subproduct" type="java.lang.String">
+   	<column name="SUB_PRODUCT" />
+   </property>
+    <property generated="never" lazy="false" name="contract_value" type="java.lang.Integer">
+   	<column name="CONTRACT_VALUE" />
+   </property>
+    <property name="next_followup_type" type="java.lang.String">
+   	<column name="NEXT_FOLLOWUP_TYPE" />
+   	</property>
+   	<property name="cc" type="java.lang.String">
+   	<column name="CC" />
+   	</property>
+   	<property name="sendTo" type="java.lang.String">
+   	<column name="SENDTO" />
+   	</property>
+   	<property name="subject" type="java.lang.String">
+   	<column name="SUBJECT" />
+   	</property>
+   	<property name="body" type="java.lang.String">
+   	<column name="BODY" />
+   	</property>
+    <property name="attachment" type="java.lang.String">
+      <column name="ATTACHMENT" />
+    </property>
+    <property name="updatedBy_list" type="java.lang.String">
+      <column name="UPDATEDBY_LIST" />
+    </property>
+     <property name="companyname" type="java.lang.String">
+      <column name="COMPANY_NAME" />
+    </property>
+      <property  name="contno" type="java.lang.String">
+   <column name="CONTACT_NO"/>
+  </property>
+  <property name="email" type="java.lang.String">
+   <column name="EMAIL"/>
+  </property>
+  <property name="rateCust" type="java.lang.String">
+   <column name="RATE_CUSTOMER"/>
+  </property>
+   <property name="covid_19_result" type="java.lang.String">
+      <column name="COVID_19_RESULT" />
+   </property>
+   <property name="corporate_email" type="java.lang.String">
+      <column name="CORPORATE_EMIAL" />
+   </property>
+   <property name="member_id" type="java.lang.String">
+      <column name="MEMBER_ID" />
+   </property>
+   <property name="WhatsApp_No" type="java.lang.String">
+      <column name="WHATSAPP_NO" />
+   </property>
+    <property name="Cust_Member_Id" type="java.lang.String">
+      <column name="CUST_MEMBER_ID" />
+   </property>
+   <property name="Interested_In" type="java.lang.String">
+      <column name="INTERESTED_IN" />
+   </property>
+      <property name="Leader_Name" type="java.lang.String">
+      <column name="LEADER_NAME" />
+   </property>
+     <property name="country" type="java.lang.String">
+      <column name="COUNTRY" />
+   </property>
+   <property name="HEALTH_CARE_TYPE" type="java.lang.String">
+      <column name="HEALTH_CARE_TYPE" />
+   </property>
+   <property name="query" type="java.lang.String">
+      <column name="QUERY" />
+   </property>
+   <property name="COUNTRY_OF_RESIDENCE" type="java.lang.String">
+      <column name="COUNTRY_OF_RESIDENCE" />
+   </property>
+   <property name="TREATMENT_COUNTRY" type="java.lang.String">
+      <column name="TREATMENT_COUNTRY" />
+   </property>
+   <property name="receipt_no" type="java.lang.String">
+    <column name="RECEIPT_NO" />
+</property>
+ <property name="old_member_id" type="java.lang.String">
+    <column name="OLD_MEMBER_ID" />
+</property>
+<property name="new_member_id" type="java.lang.String">
+    <column name="NEW_MEMBER_ID" />
+</property>
+<property name="package_type" type="java.lang.String">
+    <column name="PACKAGE_TYPE" />
+</property>
+<property name="total_price" type="java.lang.Integer">
+      <column name="TOTAL_PRICE" />
+   </property>
+   <property name="additional_test_price" type="java.lang.Integer">
+      <column name="ADDITIONAL_TEST_PRICE" />
+   </property>
+   <property name="discounted_non_discounted" type="java.lang.String">
+    <column name="DISCOUNTED_NONDISCOUNTED" />
+</property>
+<property name="collect_by" type="java.lang.String">
+    <column name="COLLECT_BY" />
+</property>
+<property name="pay_mode" type="java.lang.String">
+    <column name="PAY_MODE" />
+</property>
+<property name="bank_offer" type="java.lang.String">
+    <column name="BANK_OFFER" />
+</property>
+<property name="fresh_callable" type="java.lang.String">
+    <column name="FRESH_CALLABLE" />
+</property>
+<property name="dm_regular" type="java.lang.String">
+    <column name="DM_REGULAR" />
+</property>
+<property name="checkup_type" type="java.lang.String">
+    <column name="CHECKUP_TYPE" />
+</property>
+<property name="cmename" type="java.lang.String">
+    <column name="CMENAME" />
+</property>
+
+ </class>
+</hibernate-mapping>

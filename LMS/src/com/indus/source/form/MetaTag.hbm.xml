@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 22, 2014 5:03:16 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+
+<class name="com.indus.source.form.MetaTag" table="IHP_META_TAG">
+        <id name="recordID" type="java.lang.Integer">
+            <column name="RECORD_ID" />
+            <generator class="increment"/>
+        </id>
+        <property name="page_url" type="java.lang.String">
+            <column name="PAGE_URL" />
+        </property> 
+        <property name="canonical_url" type="java.lang.String">
+            <column name="CANONICAL_URL" />
+        </property> 
+        <property name="twitter_card" type="java.lang.String">
+            <column name="TWITTER_CARD" />
+        </property>    
+         <property name="twitter_data1" type="java.lang.Integer">
+            <column name="TWITTER_DATA1"/>
+        </property>
+         <property name="twitter_label1" type="java.lang.String">
+            <column name="TWITTER_LABEL1"/>
+        </property>
+         <property name="facebook_image" type="java.lang.String">
+            <column name="FACEBOOK_IMAGE"/>
+        </property>
+         <property name="og_type" type="java.lang.String">
+            <column name="OG_TYPE"/>
+        </property>
+         <property name="page_type" type="java.lang.String">
+            <column name="PAGE_TYPE"/>
+        </property>
+        <property name="enable" type="java.lang.Boolean">
+            <column name="ENABLE" default="1" />
+        </property>
+        <property name="images" type="java.lang.String">
+            <column name="IMAGE" />
+        </property>
+        <property name="meta_title" type="java.lang.String">
+            <column name="META_TITLE" />
+        </property>
+        <property name="meta_desc" type="java.lang.String">
+            <column name="META_DESC" />
+        </property>
+        <property name="meta_keywords" type="java.lang.String">
+            <column name="META_KEYWORDS" />
+        </property>
+        <property name="creation_date" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property>
+        <property name="modified_date" type="java.sql.Timestamp">
+            <column name="MODIFY_DATE" />
+        </property>
+        <property name="created_by" type="java.lang.String" update="false">
+            <column name="CREATED_BY" />
+        </property>
+        <property name="updated_by" type="java.lang.String">
+            <column name="UPDATED_BY" />
+        </property>
+         <property name="country" type="java.lang.String">
+            <column name="COUNTRY" />
+        </property>
+       </class>
+       </hibernate-mapping>

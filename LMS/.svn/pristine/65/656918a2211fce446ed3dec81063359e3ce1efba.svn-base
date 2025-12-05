@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.indus.source.form.IhpEnquiryType" table="IHP_ENQUIRY_TYPE">
+		<id name="recordid" type="int">
+            <column name="RECORD_ID" />
+            <generator class="increment" />
+        </id>
+        <property name="enquiryCode" type="java.lang.String">
+            <column name="ENQUIRY_CODE" />
+        </property>
+        <property name="enquiryName" type="java.lang.String">
+            <column name="ENQUIRY_NAME" />
+        </property>
+        <property name="creationDate" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property> 
+        <property name="enable" type="boolean">
+            <column name="ENABLE" default="1"/>
+        </property> 
+        <property name="modifiedDate" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property>
+	</class>
+</hibernate-mapping>

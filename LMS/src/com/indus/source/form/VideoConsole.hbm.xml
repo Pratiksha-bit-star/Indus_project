@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+                                   
+<hibernate-mapping>
+	<class name="com.indus.source.form.VideoConsole" table="IHP_MA_SEMI_VIDEOS">
+		<id name="Video_Id" type="java.lang.Integer">
+			<column name="VIDEO_ID"/>
+			<generator class="increment"/>  
+		</id>
+	 	<property name="Video_Url" type="java.lang.String">
+            <column name="VIDEO_URL" />
+        </property>
+        <property name="Video_Date" type="java.sql.Date">
+            <column name="VIDEO_DATE" />
+        </property>
+    	<property name="Video_Speaker" type="java.lang.String">
+            <column name="VIDEO_SPEAKER" />
+        </property>
+        <property name="video_Title" type="java.lang.String">
+            <column name="VIDEO_TITLE" />
+        </property>
+   		<property name="Enabled" type="java.lang.Integer">
+            <column name="ENABLED" />
+        </property>
+         <property name="Curr_Level" type="java.lang.String">
+            <column name="CURR_LEVEL" />
+        </property>
+         
+         
+   	</class>	
+</hibernate-mapping>

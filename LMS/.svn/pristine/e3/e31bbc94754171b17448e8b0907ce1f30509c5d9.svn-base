@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 3 Jul, 2015 5:38:09 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.model.IHPMemberAppt" table="IHP_MEMBER_APPOINTMENTS">
+        <id name="rec_id" type="int">
+            <column name="REC_ID" />
+            <generator class="increment" />
+        </id>
+       
+        <property name="member_id" type="java.lang.Integer">
+            <column name="MEMBER_ID" />
+        </property>
+        <property name="product_code" type="java.lang.Integer">
+            <column name="PRODUCT_CODE" />
+        </property>
+        <property name="gender" type="java.lang.String">
+            <column name="GENDER" />
+        </property>
+        <property name="dateOfBirth" type="java.util.Date">
+            <column name="DOB" />
+        </property>
+        <property name="beneficiary_name" type="java.lang.String">
+            <column name="BENEFICIARY_NAME" />
+        </property>
+        <property name="appt_number" type="java.lang.Integer">
+            <column name="APPT_NUMBER" />
+        </property>
+        <property name="appt_date" type="java.util.Date">
+            <column name="APPT_DATE" />
+        </property>
+        <property name="processed_date" type="java.util.Date">
+            <column name="PROCESSED_DATE" />
+        </property>
+        <property name="trackid" type="java.lang.String">
+            <column name="TRACKID" />
+        </property>
+        <property name="cityname" type="java.lang.String">
+            <column name="CITYNAME" />
+        </property>
+        <property name="age" type="java.lang.Integer">
+            <column name="AGE" />
+        </property>
+        <property name="productname" type="java.lang.String">
+            <column name="PRODUCTNAME" />
+        </property>
+        <property name="ben_contact_no" type="java.lang.String">
+            <column name="BEN_CONTACT_NO" />
+        </property>
+        <property name="ben_email" type="java.lang.String">
+            <column name="BEN_EMAIL" />
+        </property>
+        <property name="centre_code" type="java.lang.String">
+            <column name="CENTRE_CODE" />
+        </property>	
+        <property name="centrename" type="java.lang.String">
+            <column name="CENTRENAME" />
+        </property>
+         <property name="address" type="java.lang.String">
+            <column name="ADDRESS" />
+        </property>
+    </class>
+</hibernate-mapping>

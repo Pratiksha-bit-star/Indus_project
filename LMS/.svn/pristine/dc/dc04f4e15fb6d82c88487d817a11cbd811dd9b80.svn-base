@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 22, 2014 5:03:16 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.IhpHolidays" table="IHP_HOLIDAYS">
+        <id name="recordid" type="int">
+            <column name="ID" />
+            <generator class="increment" />
+        </id>
+        <property name="holiday" type="java.util.Date">
+            <column name="HOLIDAY" />
+        </property>
+        <property name="category" type="java.lang.String">
+            <column name="CATEGORY" />            
+        </property>
+        <property name="type" type="java.lang.String">
+            <column name="TYPE" />            
+        </property>
+        
+        <property name="creationDate" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property> 
+        
+        <property name="modifiedDate" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property>    
+         <property name="enable" type="boolean">
+            <column name="ENABLE" default="1" />
+        </property>
+        <property name="department" type="java.lang.String">
+            <column name="DEPARTMENT" />            
+        </property> 
+        <property name="holiday_occasion" type="java.lang.String">
+            <column name="HOLIDAY_OCCASION" />            
+        </property> 
+    </class>
+</hibernate-mapping>

@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.GeneFoodSourcesStaticDataPojo" table="IHP_GENE_FOOD_SOURCES">
+		<id name="record_id" type="int">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="sourcename" type="java.lang.String">
+			<column name="SOURCENAME" />
+		</property>
+		<property name="quantity" type="java.lang.String">
+			<column name="QUANTITY" />
+		</property>
+		<property name="category" type="java.lang.String">
+			<column name="CATEGORY" />
+		</property>
+		<property name="subpriority" type="java.lang.String">
+			<column name="SUBPRIORITY" />
+		</property>
+		<property name="src" type="java.lang.String">
+			<column name="SRC_CAT"/>
+		</property>
+		<property name="priority" type="java.lang.String">
+			<column name="PRIORITY" />
+		</property>		
+	</class>
+</hibernate-mapping>

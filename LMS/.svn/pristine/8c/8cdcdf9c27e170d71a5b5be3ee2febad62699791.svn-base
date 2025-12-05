@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 9, 2014 12:57:42 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+ <class name="com.indus.source.export.AllSourceExport" table="LEAD_ALLSOURCE_FEEDBACK">
+  <id name="feedbackid" type="int">
+   <column name="FEEDBACK_ID"/>
+   <generator class="assigned"/>
+  </id>
+  <property generated="never" lazy="false" name="recordid" type="int">
+   <column name="RECORD_ID"/>
+  </property>
+  <property generated="never" lazy="false" name="status" type="java.lang.String">
+   <column name="STATUS"/>
+  </property>
+  <property generated="never" lazy="false" name="substatus" type="java.lang.String">
+   <column name="CURRENT_STATUS"/>
+  </property>
+  <property generated="never" lazy="false" name="sourth" type="java.lang.String">
+   <column name="CALLER_NAME"/>
+  </property>
+  <property generated="never" lazy="false" name="area" type="java.lang.String">
+   <column name="AREA"/>
+  </property>
+  <property generated="never" lazy="false" name="closerremark" type="java.sql.Clob">
+   <column name="FEEDBACK"/>
+  </property>
+  <property generated="never" lazy="false" name="followdate" type="java.sql.Timestamp">
+   <column name="FOLLOWUP_DATES"/>
+  </property>
+  <property generated="never" lazy="false" name="openclosed" type="java.lang.String">
+   <column name="OPENCLOSED"/>
+  </property>
+  <property generated="never" lazy="false" name="validinvalid" type="java.lang.String">
+   <column name="VALID_INVALID"/>
+  </property>
+  <property generated="never" lazy="false" name="currentdate" type="java.sql.Timestamp">
+   <column name="CURRENT_DATE"/>
+  </property>
+   <property generated="never" lazy="false" name="updatedBy" type="java.lang.String">
+   <column name="UPDATED_BY"/>
+  </property>   
+  <property generated="never" lazy="false" name="validinreason" type="java.lang.String">
+   <column name="VALIIN_REASON"/>
+  </property>
+ </class>
+</hibernate-mapping>

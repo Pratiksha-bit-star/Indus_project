@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 29, 2014 10:25:04 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.user.model.User" table="IHP_EMPLOYEEPROFILE">
+		<id name="record_id" type="int">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="emailid" type="java.lang.String">
+			<column name="EMP_EMAIL" />
+		</property>
+		<property name="emp_firstname" type="java.lang.String">
+			<column name="EMP_FIRSTNAME" />
+		</property>
+		<property name="emp_middle" type="java.lang.String">
+			<column name="EMP_MIDDLE" />
+		</property>
+		<property name="emp_lastname" type="java.lang.String">
+			<column name="EMP_LASTNAME" />
+		</property>
+		<property name="designation" type="java.lang.String">
+			<column name="DESIGNATION" />
+		</property>
+		<property name="department" type="java.lang.String">
+			<column name="DEPARTMENT" />
+		</property>
+		<property name="mobno" type="java.lang.String">
+			<column name="MOBNO" />
+		</property>
+		<property name="phno" type="java.lang.String">
+			<column name="PHNO" />
+		</property>
+		<property name="dob" type="java.lang.String">
+			<column name="DOB" />
+		</property>
+		<property name="doj" type="java.lang.String">
+			<column name="DOJ" />
+		</property>
+		<property name="username" type="java.lang.String" unique="true"
+			update="false">
+			<column name="EMP_USERNAME" />
+		</property>
+		<property name="password" type="java.lang.String">
+			<column name="EMP_PASSWORD" />
+		</property>
+		<property name="enabled" type="boolean">
+			<column name="ENABLED" />
+		</property>
+		<property name="status" type="boolean">
+			<column name="STATUS" />
+		</property>
+		<property name="creationDate" type="java.util.Date" update="false">
+			<column name="CREATION_DATE" />
+		</property>
+		<property name="modifiedDate" type="java.util.Date">
+			<column name="MODIFIED_DATE" />
+		</property>
+		<property name="parentid" type="java.lang.String">
+			<column name="PARENTS" />
+		</property>
+		<property name="empid" type="java.lang.String">
+			<column name="EMP_ID" />
+		</property>
+	</class>
+</hibernate-mapping>

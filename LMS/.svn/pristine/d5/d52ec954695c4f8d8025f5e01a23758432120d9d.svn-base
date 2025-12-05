@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 22, 2014 5:03:28 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.IhpEmp" table="IHP_EMPLOYEEPROFILE">
+        <id name="record_id" type="java.lang.String">
+            <column name="RECORD_ID" />
+            <generator class="assigned" />
+        </id>
+        <property name="emp_firstname" type="java.lang.String">
+            <column name="EMP_FIRSTNAME" />
+        </property>
+        <property name="status" type="int">
+            <column name="STATUS" />
+        </property>
+        <property name="department" type="java.lang.String">
+            <column name="DEPARTMENT" />
+        </property>
+        <property name="emp_uname" type="java.lang.String">
+            <column name="EMP_USERNAME" />
+        </property>
+        <property name="enable" type="boolean">
+            <column name="ENABLED" default="1" />
+        </property>
+    </class>
+</hibernate-mapping>

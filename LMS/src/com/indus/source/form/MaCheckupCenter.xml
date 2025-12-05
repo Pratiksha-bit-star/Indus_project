@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+                                   
+<hibernate-mapping>
+	<class name="com.indus.source.form.MaCheckupCenter" table="IHP_MA_CHECKUP_CENTERS">
+		<id name="slNo" type="java.lang.Integer">
+			<column name="SLNO"/>
+			<generator class="increment"/>  
+		</id>
+	 	<property name="domain" type="java.lang.String">
+            <column name="DOMAIN" />
+        </property>
+    	<property name="hospital_name" type="java.lang.String">
+            <column name="HOSPITAL_NAME" />
+        </property>
+        <property name="url" type="java.lang.String">
+            <column name="URL" />
+        </property>
+   		<property name="hospital_image" type="java.lang.String">
+            <column name="HOSPITAL_IMAGE" />
+        </property>
+         <property name="hospitial_address" type="java.lang.String">
+            <column name="HOSPITAL_ADDRESS" />
+        </property>
+          <property name="city" type="java.lang.String">
+            <column name="CITY" />
+        </property>
+          <property name="state" type="java.lang.String">
+            <column name="STATE" />
+        </property>
+          <property name="hospital_desc" type="java.lang.String">
+            <column name="HOSPITAL_DESCRIPTION" />
+        </property>
+          <property name="services" type="java.lang.String">
+            <column name="SERVICES" />
+        </property>
+        <property name="cc_name" type="java.lang.String">
+            <column name="CC_NAME" />
+        </property>
+   		 <property name="creation_date" type="java.util.Date" update="false">
+            <column name="CREATE_DATE" />
+        </property>
+         <property name="modified_date" type="java.sql.Timestamp">
+            <column name="MODIFY_DATE" />
+        </property>
+        <property name="product_idfr" type="java.lang.String">
+            <column name="PRODUCT_IDFR" />
+        </property>
+         <property name="enabled" type="java.lang.Boolean">
+            <column name="ENABLED" />
+        </property>
+         <property name="cc_latitude" type="java.lang.Float">
+            <column name="CC_LATITUDE" />
+        </property>
+          <property name="cc_longitude" type="java.lang.Float">
+            <column name="CC_LONGITUDE" />
+        </property>
+   		 <property name="centerCode" type="java.lang.Integer">
+            <column name="CENTERCODE" />
+        </property>
+         <property name="cc_number" type="java.lang.Long">
+            <column name="CC_NUMBER" />
+        </property>
+        <property name="cc_email" type="java.lang.String">
+            <column name="CC_EMAIL" />
+        </property>
+          <property name="country" type="java.lang.String">
+            <column name="COUNTRY" />
+        </property>
+           <property name="product_code" type="java.lang.Integer">
+            <column name="PRODUCT_CODE" />
+        </property>
+   	</class>	
+</hibernate-mapping>

@@ -1,0 +1,113 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 8 Oct, 2015 11:17:14 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.phc.process.RegistrationPhc" table="IHP_PHC_REGISTERATION">
+        <id name="record_id" type="java.lang.Integer">
+        <generator class="sequence">	   
+	    <param name="sequence">PHC_REGISTRATION_SEQ</param>
+	    </generator>
+        </id>
+        <property name="first_name" type="java.lang.String">
+            <column name="FIRST_NAME" />
+        </property>
+        <property name="last_name" type="java.lang.String">
+            <column name="LAST_NAME" />
+        </property>
+        <property name="mobile" type="java.lang.String">
+            <column name="MOBILE" />
+        </property>
+        <property name="email" type="java.lang.String">
+            <column name="EMAIL" />
+        </property>
+        <property name="occupation" type="java.lang.String">
+            <column name="OCCUPATION" />
+        </property>
+        <property name="enable" type="java.lang.Boolean">
+            <column name="ENABLE" />
+        </property>
+        <property name="status" type="java.lang.String">
+            <column name="STATUS" />
+        </property>
+        <property name="city" type="java.lang.String">
+            <column name="CITY" />
+        </property>
+        <property name="state" type="java.lang.String">
+            <column name="STATE" />
+        </property>
+        <property name="creationDate" type="java.util.Date">
+            <column name="CREATION_DATE" />
+        </property>
+        <property name="createdby" type="java.lang.String">
+            <column name="CREATED_BY" />
+        </property>
+         <property name="group_location" type="java.lang.String">
+            <column name="GROUP_LOCATION" />
+        </property>
+         <property name="country" type="java.lang.String">
+            <column name="COUNTRY" />
+        </property>
+        <property name="pin" type="java.lang.String">
+            <column name="PIN" />
+        </property>        
+        <property name="activityid" type="java.lang.String">
+            <column name="ACTIVITY_ID" />
+        </property>
+        <property name="activityType" type="java.lang.String">
+            <column name="ACTIVITY_TYPE" />
+        </property>
+        <property name="modifiedDate" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property> 
+        <property name="nameofbusiness" type="java.lang.String">
+            <column name="NAMEOFBUSINESS" />
+        </property>
+        <property name="panno" type="java.lang.String">
+            <column name="PANNO" />
+        </property>
+        <property name="location" type="java.lang.String">
+            <column name="LOCATION" />
+        </property>
+        <property name="packages" type="java.lang.String">
+            <column name="PACKAGES" />
+        </property>
+        <property name="idproof" type="java.lang.String">
+            <column name="IDPROOF" />
+        </property>
+        
+         <property name="phcid" type="java.lang.String">
+            <column name="PHC_ID" />
+        </property>
+        <set name="register_Feedbacks" table="IHP_PHC_REGISTER_FOLLOWUP" inverse="true" cascade="all" lazy="true">
+            <key>
+                <column name="REGISTRATION_PHC_ID" />
+            </key>
+            <one-to-many class="com.indus.phc.process.Phc_Register_Feedback"/>
+        </set>
+      <property name="assignedTo" type="java.lang.String">
+            <column name="ASSIGNED_TO" />
+        </property> 
+      <property name="updatedBy" type="java.lang.String">
+            <column name="UPDATED_BY" />
+      </property>   
+       <property name="employeeId" type="java.lang.Integer">
+            <column name="EMPLOYEE_ID" />
+        </property>
+        <property name="closerremark" type="text">
+            <column name="CLOSERMARK" />
+        </property> 
+        <property name="next_followup_date" type="java.util.Date">
+            <column name="NEXT_FOLLOWUP_DATE" />
+        </property>
+         <property name="next_followup_type" type="text">
+            <column name="NEXT_FOLLOWUP_TYPE" />
+        </property>           
+      <filter name="ASSIGNED_TO" condition="ASSIGNED_TO IN(:assignedTo)"></filter>
+        
+    </class>
+    
+    <filter-def name="ASSIGNED_TO">
+    <filter-param name="assignedTo" type="java.lang.String"/>
+    </filter-def>
+</hibernate-mapping>

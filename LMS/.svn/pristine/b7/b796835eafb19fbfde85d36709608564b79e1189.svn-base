@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.indus.source.form.IhpGenePersonalDetails"
+           table="IHP_GENE_PERSONAL_DETAILS">
+        <id name="record_id" type="long">
+            <column name="RECORD_ID" />
+            <generator class="sequence">
+                <param name="sequence">personaldetails_seq</param> 
+            </generator>
+        </id>
+         <property name="beneficary_id" type="java.lang.String">
+            <column name="BENEFICARY_ID" />
+        </property>
+         <property name="name" type="java.lang.String">
+            <column name="NAME" />
+        </property>
+        
+         <property name="age" type="int">
+            <column name="AGE" />
+        </property>
+        <property name="gender" type="java.lang.String">
+            <column name="GENDER" />
+        </property>
+         <property name="bmi" type="double">
+            <column name="BMI" />
+        </property>
+         <property name="target_objectives" type="java.lang.String">
+            <column name="TARGET_OBJECTIVES" />
+        </property>
+        <property name="creation_date" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property>
+        <property name="modified_date" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property>
+         <property name="created_by" type="java.lang.String">
+            <column name="CREATED_BY" />
+        </property>
+        <property name="version_type" type="java.lang.String">
+            <column name="VERSION_TYPE" />
+        </property>
+        </class>
+        </hibernate-mapping>

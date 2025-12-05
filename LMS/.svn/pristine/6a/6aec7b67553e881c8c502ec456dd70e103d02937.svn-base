@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 12 Oct, 2015 4:32:38 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.phc.process.PHCActivityMaster" table="IHP_PHC_ACTIVITY_MASTERS">
+        <id name="activity_type_id" type="java.lang.Integer">
+            <column name="ACTIVITY_TYPE_ID" />
+            <generator class="sequence">
+            <param name="sequence">IHP_PHC_ACTIVITY_MASTER_SEQ</param>
+            </generator>
+        </id>
+        <property name="activitytypedesc" type="java.lang.String">
+            <column name="ACTIVTY_TYPE_DESC" />
+        </property>
+        
+   
+        <property name="creation_datetime" type="java.util.Date" update="false">
+            <column name="CREATED_DATE" />
+        </property>
+        
+              <property name="enabled" type="java.lang.Boolean">
+            <column name="ENABLED" />
+        </property>  
+      
+       
+        <property name="created_by" type="java.lang.String" update="false">
+            <column name="CREATED_BY" />
+        </property>
+        
+        <property name="updated_by" type="java.lang.String">
+            <column name="UPDATED_BY" />
+        </property> 
+        
+         <property name="modified_datetime" type="java.sql.Timestamp">
+            <column name="MODIFIED_DATE" />
+        </property>  
+           
+    </class>  
+</hibernate-mapping>

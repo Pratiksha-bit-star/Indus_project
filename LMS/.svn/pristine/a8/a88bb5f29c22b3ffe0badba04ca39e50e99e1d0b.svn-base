@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 6 Oct, 2015 10:19:14 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.MswipeFollowup" table="IHP_MSWIPE_FOLLOWUP">
+        <id name="record_id" type="java.lang.Integer">
+            <column name="RECORD_ID" />
+            <generator class="assigned" />
+        </id>
+        <property name="member_id" type="java.lang.Integer">
+            <column name="MEMBER_ID" />
+        </property>
+        <property name="creation_date" type="timestamp">
+            <column name="CREATION_DATE" />
+        </property>
+        <property name="followup_status" type="java.lang.String">
+            <column name="FOLLOWUP_STATUS" />
+        </property>
+        <property name="remarks" type="java.lang.String">
+            <column name="REMARKS" />
+        </property>
+        <property name="enable" type="java.lang.Boolean">
+            <column name="ENABLE" />
+        </property>
+        <property name="r_id" type="java.lang.String">
+            <column name="RID" />
+        </property>
+        <property name="longitude" type="java.lang.String">
+            <column name="LONGITUDE" />
+        </property>
+        <property name="latitude" type="java.lang.String">
+            <column name="LATITUDE" />
+        </property>
+         <property name="address" type="java.lang.String">
+            <column name="ADDRESS" />
+        </property>
+        <property name="area" type="java.lang.String">
+            <column name="AREA" />
+        </property>
+         <property name="city" type="java.lang.String">
+            <column name="CITY" />
+        </property>
+        <property name="state" type="java.lang.String">
+            <column name="STATE" />
+        </property>
+        <property name="country" type="java.lang.String">
+            <column name="COUNTRY" />
+        </property>
+        <property name="pincode" type="java.lang.String">
+            <column name="PINCODE" />
+        </property>
+    </class>
+</hibernate-mapping>

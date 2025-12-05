@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.GeneSummaryReportPhysicianSendStatus" table="IHP_GENE_SEND_PHY_STATUS">
+		<id name="RECORD_ID" type="int">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="BENEFICIARY_ID" type="java.lang.String">
+			<column name="BENEFICIARY_ID" />
+		</property>
+		<property name="SEND_TO_PHYSICIAN_STATUS" type="java.lang.String">
+			<column name="SEND_TO_PHYSICIAN_STATUS" />
+		</property>
+		  <property name="DATE_OF_SEND_TO_PHYSICIAN" type="java.util.Date" >
+            <column name="DATE_OF_SEND_TO_PHYSICIAN" />
+        </property>
+        <property name="UPDATED_BY" type="java.lang.String">
+            <column name="UPDATED_BY" />
+        </property>
+        <property name="REPORT_PATH" type="java.lang.String">
+            <column name="REPORT_PATH" />
+        </property>
+        <property name="REPORT_VERSION" type="java.lang.String">
+            <column name="REPORT_VERSION" />
+        </property>
+	</class>
+</hibernate-mapping>

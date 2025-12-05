@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping >
+	<class name="com.indus.source.form.ProductMasters" table="PRODUCTMASTER">
+		<id name="recordID" type="java.lang.Integer">
+			<column name="PRODUCTID" />
+			<generator class="increment" />  
+		</id>
+		<property name="product_code" type="java.lang.Integer">
+			<column name="PRODUCTCODE" />
+		</property>
+		<property name="product_name" type="java.lang.String">
+			<column name="PRODUCTNAME" />
+		</property>
+		<property name="product_short_code" type="java.lang.String">
+			<column name="PRODUCTSHORTCODE" />
+		</property>
+		<property name="product_type" type="java.lang.String"> 
+			<column name="PRODUCTTYPE" />
+		</property>
+		<property name="product_desc" type="java.lang.String"> 
+			<column name="PRODUCTDESCRIPTION" />
+		</property>
+		<property name="product_tests" type="java.lang.Integer"> 
+			<column name="PRODUCTTESTS" />
+		</property>
+		<property name="product_off_Price" type="java.lang.Integer"> 
+			<column name="PRODUCTOFFERPRICE" />
+		</property>
+		<property name="product_MRP" type="java.lang.Integer"> 
+			<column name="PRODUCTMRP" />
+		</property>
+		<property name="product_date_added" type="java.util.Date" update="false">
+			<column name="PRODUCTDATEADDED" />
+		</property>
+		<property name="product_sale_start_date" type="java.util.Date">
+			<column name="PRODUCTSALESTARTDATE" />
+		</property>
+		<property name="product_Last_modified" type="java.util.Date">
+			<column name="PRODUCTLASTMODIFIED" />
+		</property>
+		<property name="product_sale_end_date" type="java.util.Date">
+			<column name="PRODUCTSALEENDDATE" />
+		</property>
+		<property name="produst_status" type="java.lang.String"> 
+			<column name="PRODUCTSTATUS" />
+		</property>
+		<property name="dollar_price" type="java.lang.Integer"> 
+			<column name="DOLLARPRICE" />
+		</property>
+		<property name="visibility_flag" type="java.lang.Boolean"> 
+			<column name="VISIBILITY_FLAG" />
+		</property>
+		<property name="product_order" type="java.lang.Integer"> 
+			<column name="PRODUCT_ORDER" />
+		</property>
+		<property name="thumbnaimage_path" type="java.lang.String">
+			<column name="THUMBNAILIMAGE_PATH" />
+		</property>
+		<property name="view_details_link" type="java.lang.String">
+			<column name="VIEWDETAILS_LINK" />
+		</property>
+		<property name="AED_price" type="java.lang.Integer"> 
+			<column name="AED_PRICE" />
+		</property>
+		<property name="USD_price" type="java.lang.Integer"> 
+			<column name="USD_PRICE" />
+		</property>
+		<property name="joining_type" type="java.lang.String"> 
+			<column name="JOINING_TYPE" />
+		</property>
+	</class>
+</hibernate-mapping>

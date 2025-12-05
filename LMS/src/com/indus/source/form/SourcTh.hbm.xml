@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 4, 2014 11:57:45 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.SourcTh" table="IHP_SOURCETH" dynamic-update="true">
+        <id name="recordid" type="int">
+            <column name="RECORD_ID" />
+            <generator class="increment" />
+        </id>
+        <property name="sourceth" type="java.lang.String" >
+            <column name="SOURCE_THROUGH" unique="true"/>
+        </property>
+         <property name="creationDate" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property> 
+        <property name="enabled" type="boolean">
+            <column name="STATUS" default="1"/>
+        </property> 
+        <property name="modifiedDate" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property>    
+        <property name="department" type="java.lang.String">
+            <column name="DEPARTMENT" />            
+        </property>    
+    </class>
+</hibernate-mapping>

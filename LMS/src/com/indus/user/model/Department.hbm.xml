@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.user.model.Department" table="IHP_DEPT">
+        <id name="recordid" type="int">
+            <column name="RECORD_ID" />
+            <generator class="increment" />
+        </id>
+        <property name="dept" type="java.lang.String">
+            <column name="DEPARTMENT" />
+        </property>
+        <property name="status" type="int">
+            <column name="STATUS" />
+        </property>
+        <property name="creationDate" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property> 
+        <property name="modifiedDate" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property> 
+        <property name="departmentAdmin" type="java.lang.String">
+        <column name="DEPARTMENT_ADMIN"></column>
+        </property>
+    </class>
+</hibernate-mapping>

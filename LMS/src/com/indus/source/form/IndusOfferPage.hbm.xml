@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+                                   
+<hibernate-mapping>
+	<class name="com.indus.source.form.IndusOfferPage" table="IHP_INDUS_OFFER_MASTER">
+			<id name="offer_Id" type="java.lang.Integer">
+			<column name="OFFER_ID"/>
+			<generator class="increment"/>  
+		</id>
+	 	<property name="First_Start_Date" type="java.sql.Date">
+            <column name="FIRST_START_DATE" />
+        </property>
+        <property name="First_End_Date" type="java.sql.Date">
+            <column name="FIRST_END_DATE" />
+        </property>
+    	<property name="Small_Description" type="java.lang.String">
+            <column name="SMALL_DESCRIPTION" />
+        </property>
+                
+   	</class>	
+</hibernate-mapping>

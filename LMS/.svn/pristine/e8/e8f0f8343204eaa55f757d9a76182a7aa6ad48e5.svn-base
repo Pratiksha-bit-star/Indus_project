@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Nov 10, 2014 4:28:23 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.process.TRFeedback" table="USER_PAY_TRAN_FEEDBACK">
+        <id name="feedback_id" type="int" access="field">
+            <column name="FEEDBACK_ID" />
+            <generator class="sequence">
+            <param name="sequence">USER_PAY_TRAN_FEEDBACK_SEQ</param>
+            </generator>
+        </id>
+        <property name="trRecordID" type="int" access="field">
+            <column name="RECORD_ID" />
+        </property>
+        <property name="feedback" type="java.lang.String" access="field">
+            <column name="FEEDBACK" />
+        </property>
+        <property name="current_date" type="java.sql.Timestamp" access="field">
+            <column name="CURRENT_DATE" />
+        </property>
+        <property name="caller_name" type="java.lang.String" access="field">
+            <column name="CALLER_NAME" />
+        </property>
+        <property name="sale_type" type="java.lang.String" access="field">
+            <column name="STATUS" />
+        </property>
+        <property name="openclose" type="java.lang.String" access="field">
+            <column name="SALESTYPE" />
+        </property>
+        <property name="txtCurrentStatus" type="java.lang.String" access="field">
+            <column name="CURRENT_STATUS" />
+        </property>
+        <property name="city" type="java.lang.String" access="field">
+            <column name="CITY" />
+        </property>
+        <property name="forwardedTo" type="java.lang.String" access="field">
+            <column name="FORWARDED_TO" />
+        </property>
+    </class>
+</hibernate-mapping>

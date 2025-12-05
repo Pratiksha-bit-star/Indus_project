@@ -1,0 +1,102 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 14, 2014 2:46:46 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+
+
+ <class name="com.indus.source.form.Mvt_Hospital" table="IHP_MEDICAL_TOURISM_HOSPITALS">
+        <id name="SR_NO" type="java.lang.Integer">
+            <column name="SR_NO" />
+           	<generator class="increment" />
+        </id>
+        <property name="HOSPITAL_NAME" type="java.lang.String">
+            <column name="HOSPITAL_NAME" />
+        </property>
+        
+         <property name="LOCATION" type="java.lang.String">
+            <column name="LOCATION" />
+        </property>
+        
+         <property name="HOSPITAL_ADDRESS" type="java.lang.String">
+            <column name="HOSPITAL_ADDRESS" />
+        </property>
+        
+        <property name="CITY" type="java.lang.String">
+            <column name="CITY" />
+        </property>
+        
+        <property name="HOSPITAL_INFORMATION" type="java.lang.String">
+            <column name="HOSPITAL_INFORMATION" />
+        </property>
+        
+        <property name="ACCREDIATIONS" type="java.lang.String">
+            <column name="ACCREDIATIONS" />
+        </property>
+        
+        <property name="DEPARTMENT" type="java.lang.String">
+            <column name="DEPARTMENT" />
+        </property>
+        
+         <property name="HOSPITAL_COUNTRY" type="java.lang.String">
+            <column name="HOSPITAL_COUNTRY" />
+        </property>
+        
+        <property name="TREATEMENT" type="java.lang.String">
+            <column name="TREATEMENT" />
+        </property>
+        
+         <property name="TOP_HOS_PRIORITY" type="java.lang.String">
+            <column name="TOP_HOS_PRIORITY" />
+        </property>
+        
+        <property name="ENABLE" type="java.lang.Integer">
+            <column name="ENABLE" />
+        </property>
+        
+        <property name="STATE" type="java.lang.String">
+            <column name="STATE" />
+        </property>
+        
+        <property name="HOSPITAL_SPECIALITY" type="java.lang.String">
+            <column name="HOSPITAL_SPECIALITY" />
+        </property>
+        
+         <property name="ESTABLISHED_YEAR" type="java.lang.String">
+            <column name="ESTABLISHED_YEAR" />
+        </property>
+        
+         <property name="URL" type="java.lang.String">
+            <column name="URL" />
+        </property>
+        
+        <property name="HOSPITAL_PHOTOGRAPH" type="java.lang.String">
+            <column name="HOSPITAL_PHOTOGRAPH" />
+        </property>
+        
+        <property name="NO_OF_ICU_BEDS" type="java.lang.String">
+            <column name="NO_OF_ICU_BEDS" />
+        </property>
+        
+          <property name="HOSPITAL_LOGO" type="java.lang.String">
+            <column name="HOSPITAL_LOGO" />
+        </property>
+        
+          <property name="FACILITIES" type="java.lang.String">
+            <column name="FACILITIES" />
+        </property>
+        
+          <property name="HOS_CITY_PRIORITY" type="java.lang.String">
+            <column name="HOS_CITY_PRIORITY" />
+        </property>
+        
+        <property name="TERMS_AND_SPECIALITIES" type="java.lang.String">
+            <column name="TERMS_AND_SPECIALITIES" />
+        </property>
+        
+        <property name="HOSPITAL_PRIORITY" type="java.lang.String">
+            <column name="HOSPITAL_PRIORITY" />
+        </property>
+        
+    </class>  
+</hibernate-mapping>

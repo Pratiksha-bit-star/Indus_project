@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 22, 2014 5:03:16 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.NutriSummaryMaster" table="IHP_NUTRI_SUMMARY_MASTER">
+        <id name="record_id" type="int">
+            <column name="RECORD_ID" />
+            <generator class="increment" />
+        </id>
+    
+        <property name="section" type="java.lang.String">
+            <column name="SECTION" />
+        </property>
+        
+        <property name="shorthand" type="java.lang.String">
+            <column name="SHORTHAND" />
+        </property>
+        
+         <property name="category" type="java.lang.String">
+            <column name="CATEGORY" />
+        </property>
+        <property name="possible_outcome" type="java.lang.String">
+            <column name="POSSIBLE_OUTCOME" />
+        </property>
+        
+        <property name="risk_category" type="java.lang.String">
+            <column name="RISK_CATEGORY" />
+        </property>
+        
+        <property name="combination_code" type="java.lang.String">
+            <column name="COMBINATION_CODE" />
+        </property>
+        
+        <property name="combination_details" type="java.lang.String">
+            <column name="COMBINATION_DETAILS" />
+        </property>
+        
+        <property name="bmi_normal" type="java.lang.String">
+            <column name="BMI_NORMAL" />
+        </property>
+        
+        <property name="bmi_overweight" type="java.lang.String">
+            <column name="BMI_OVERWEIGHT" />
+        </property>
+        
+        <property name="bmi_underweight" type="java.lang.String">
+            <column name="BMI_UNDERWEIGHT" />
+        </property>
+        
+        <property name="minor_above_fifteen" type="java.lang.String">
+            <column name="MINOR_ABOVE_FIFTEEN" />
+        </property>
+        
+        <property name="minor_below_fifteen" type="java.lang.String">
+            <column name="MINOR_BELOW_FIFTEEN" />
+        </property>
+        
+        <property name="bmi_obese" type="java.lang.String">
+            <column name="BMI_OBESE" />
+        </property>
+        
+        <property name="traits" type="java.lang.String">
+            <column name="TRAITS" />
+        </property>
+        
+            <property name="benefits_with_exercise" type="java.lang.String">
+            <column name="BENEFITS_WITH_EXERCISE" />
+        </property>
+        
+         <property name="power_vs_endurance" type="java.lang.String">
+            <column name="POWER_VS_ENDURANCE" />
+        </property>
+        
+         <property name="fitness_risk" type="java.lang.String">
+            <column name="FITNESS_RISK" />
+        </property>
+         <property name="benefits_with_exe" type="java.lang.String">
+            <column name="BENEFITS_WITH_EXE" />
+        </property>
+        <property name="powervsendurance" type="java.lang.String">
+            <column name="POWERVSENDURANCE" />
+        </property>
+    </class>
+</hibernate-mapping>

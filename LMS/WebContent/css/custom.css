@@ -1,0 +1,78 @@
+@media handheld, only screen and  (max-width : 768px) {
+.pageHeader {margin-left:10% !important; float:left; border:0px solid red;}
+.membername{ margin:1% 3% !important; color:#fff;}
+#notification_li{position:absolute !important; margin-right:30% !important;}
+}
+
+
+.membername{float:right; margin: 0.5% 20%  0%  0%; color:#fff}
+.mainwrapper h4, .membername{font-size:14px !important;}
+.pageHeader 
+{
+   color:#fff; 
+   position:absolute; 
+   margin-left:250px; 
+   margin-top:-40px; 
+   padding:0px; 
+   z-index:1001; 
+    /*color: #fff;
+  	margin-left: 240px;
+    margin-top: 8px;
+    padding: 0px;
+    z-index: 1001;
+    overflow: hidden;
+    position: fixed;*/
+}
+
+.hide
+{
+  display:none;
+}
+#newform .fieldgroup label { color: red; text-align: center;}
+#AddNewLeadForm {
+width:100%;
+height:100%;
+opacity:0.98;
+top:0;
+left:0;
+display:none;
+position:fixed;
+background-color:#313131;
+overflow:scroll;
+}
+
+.ui-dialog-title{
+    font-size: 150% !important;
+    font-weight:bold;
+    color: #428bca !important;
+}
+
+.ui-dialog .ui-dialog-titlebar-close {
+    height: 20px;
+    left: 270px;
+    margin: -10px 4px 0;
+    position: absolute;
+    top: 22%;
+    width: 20px;
+    background-image: url("./images/close Blue.png");
+    border: 0px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#notification_li{position:absolute; top:13px; right:5%;}
+
+#notification_count {
+padding: 3px 7px 3px 7px;
+background: #cc0000;
+color: #ffffff;
+font-weight: bold;
+margin-left: 77px;
+border-radius: 9px;
+position: absolute;
+font-size: 11px;
+}
+
+.membername a {
+    color: #fff;
+}

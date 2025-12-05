@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 22, 2014 5:03:16 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+
+<class name="com.indus.source.form.Messenger" table="IHP_MA_MESSAGE">
+        <id name="msgId" type="java.lang.Integer">
+            <column name="RECORD_ID"/>
+            	<generator class="sequence">
+	    			<param name="sequence">messenger_seq</param>
+	    		</generator>
+        </id>
+        <property name="sendto_memberid" type="java.lang.Integer">
+            <column name="SENDTO_MEMBERID" />
+        </property> 
+        <property name="msg_createdby" type="java.lang.Integer">
+            <column name="MSG_CREATEDBY" />
+        </property> 
+        <property name="msg_createddt" type="java.util.Date">
+            <column name="MSG_CREATEDDT" />
+        </property>    
+         <property name="reminder_yn" type="java.lang.String">
+            <column name="REMINDER_YN"/>
+        </property>
+         <property name="reminder_on" type="java.util.Date">
+            <column name="REMINDER_ON"/>
+        </property>
+         <property name="msg_content" type="java.lang.String">
+            <column name="MSG_CONTENT"/>
+        </property>
+         <property name="replied" type="java.lang.Boolean">
+            <column name="REPLIED"/>
+        </property>
+         <property name="type" type="java.lang.String">
+            <column name="TYPE"/>
+        </property>
+        <property name="enable" type="java.lang.Boolean">
+            <column name="ENABLE" default="1" />
+        </property>
+        <property name="relationalId" type="java.lang.Integer">
+            <column name="RELATIONALID" />
+        </property>
+        <property name="mm_level" type="java.lang.String">
+            <column name="MM_LEVEL" />
+        </property>
+        
+       </class>
+       </hibernate-mapping>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC  
+ "-//Hibernate/Hibernate Mapping DTD 3.0//EN"  
+ "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">  
+ 
+<hibernate-mapping>
+
+	<class name="com.indus.source.form.Test_hdfc_corporate" table="TEST_HDFC_CORPORATE" lazy="false">
+		
+		<id name="record_id" column="RECORD_ID" type="integer">
+			<generator class="assigned"></generator>
+		</id>
+		
+		<property name="current_session" column="CURRENT_SESSION" type="string" length="30"/>
+		<property name="result" column="RESULT" type="java.lang.String" length="100"/>
+		<property name="postDate" column="POSTDATE" type="string" length="30"/>
+		<property name="auth" column="AUTH" type="integer" length="10"/>
+		<property name="ref" column="REF" type="long" length="20"/>
+		<property name="udf1" column="UDF1" type="string" length="50"/>
+		<property name="udf2" column="UDF2" type="string" length="30"/>
+		<property name="udf3" column="UDF3" type="string" length="50"/>
+		<property name="udf4" column="UDF4" type="string" length="100"/>
+		<property name="udf5" column="UDF5" type="string" length="200"/>
+		<property name="errorno" column="ERRORNO" type="string" length="15"/>
+		<property name="errortext" column="ERRORTEXT" type="string" length="255"/>
+		<property name="payid" column="PAYID" type="long" length="18"/>
+		<property name="amt_sent" column="AMT_SENT" type="int" length="6"/>
+		<property name="amt" column="AMT" type="int" length="10"/>
+		<property name="transactionDateTime" column="TRANSACTIONDATETIME" type="timestamp" length="7"/>
+		<property name="trackid" column="TRACKID" type="java.lang.String" length="50"/>
+		<property name="sid" column="SID" type="string" length="50"/>
+		<property name="payment_option" column="PAYMENT_OPTION" type="string" length="30"/>
+		<property name="first_name" column="FIRST_NAME" type="string" length="50"/>
+		<property name="middle_name" column="MIDDLE_NAME" type="string" length="50"/>
+		<property name="last_name" column="LAST_NAME" type="string" length="50"/>
+		<property name="tel_off" column="TEL_OFF" type="string" length="20"/>
+		<property name="tel_res" column="TEL_RES" type="string" length="20"/>
+		<property name="paymode" column="PAYMODE" type="string" length="30"/>
+		<property name="source_site" column="SOURCE_SITE" type="string" length="50"/>
+		<property name="joining_type" column="JOINING_TYPE" type="string" length="30"/>
+		<property name="mm_temp_id" column="MM_TEMP_ID" type="integer" length="10"/>
+		<property name="authusd" column="AUTHUSD" type="string" length="20"/>
+		<property name="tranid" column="TRANID" type="string" length="20"/>
+		<property name="lead_from" column="LEAD_FROM" type="string" length="40"/>
+		<property name="salestype" column="SALESTYPE" type="string" length="25"/>
+		<property name="gender" column="GENDER" type="string" length="10"/>
+		<property name="member_id" column="MEMBER_ID" type="string" length="50"/>
+		<property name="fb_sent" column="FB_SENT" type="string" length="5"/>
+		<property name="city" column="CITY" type="string" length="20"/>
+		<property name="nl_sub" column="NL_SUB" type="string" length="5"/>
+		<property name="prefered_emibank" column="PREFERED_EMIBANK" type="string" length="30"/>
+		<property name="prefered_emiplan" column="PREFERED_EMIPLAN" type="string" length="15"/>
+		<property name="rn_member_id" column="RN_MEMBER_ID" type="long" length="15"/>
+		<property name="relation" column="RELATION" type="string" length="10"/>
+		<property name="center_name" column="CENTER_NAME" type="string" length="400"/>
+		<property name="referer" column="REFERER" type="string" length="200"/>
+		<property name="bank_currency" column="BANK_CURRENCY" type="string" length="10"/>
+		<property name="product_type" column="PRODUCT_TYPE" type="string" length="15"/>
+	</class>
+
+</hibernate-mapping>

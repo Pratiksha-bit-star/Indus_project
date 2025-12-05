@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 14 Sep, 2015 12:37:15 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.phc.process.PhcFollowupsMaster" table="IHP_PHC_FOLLOWUP_MASTER">
+       
+         <id name="recordid" type="java.lang.Integer">
+        <column name="FOLLOWUP_TYPE_ID"/>
+	    <generator class="sequence">	   
+	   <param name="sequence">IHP_PHC_FOLLOWUP_MASTER_SEQ</param>
+	    </generator>
+        </id>
+                
+        <property name="followup_desc" type="java.lang.String">
+            <column name="FOLLOWUP_DESC" />
+        </property>
+        
+        <property name="followup_code" type="java.lang.String">
+            <column name="FOLLOWUP_CODE" />
+        </property>                  
+        
+        <property name="creationDate" type="java.util.Date" update="false">
+            <column name="CREATED_DATE" />
+        </property>
+           <property name="modifiedDate" type="java.util.Date" update="true"> 
+            <column name="MODIFIED_DATE" />
+        </property>
+
+        <property name="created_by" type="java.lang.String">
+            <column name="CREATED_BY" />
+        </property>
+        
+          <property name="related_to" type="java.lang.String">
+            <column name="RELATED_TO" />
+        </property> 
+                
+        <property name="enable" type="java.lang.Boolean">
+            <column name="ENABLED" />
+        </property>
+
+     <property name="updated_by" type="java.lang.String">
+            <column name="UPDATED_BY" />
+        </property> 
+         <property name="next_followup_type" type="java.lang.String">
+            <column name="NEXT_FOLLOWUP_TYPE" />
+        </property>
+        
+    </class>  
+</hibernate-mapping>

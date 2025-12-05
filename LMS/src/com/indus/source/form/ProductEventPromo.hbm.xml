@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.ProductEventPromo" table="PRODUCT_EVENTPROMO">
+		<id name="recordid" type="int">
+			<column name="PE_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="eventcode" type="java.lang.String">
+			<column name="EVENT_CODE" />
+		</property>
+		<property name="productcode" type="java.lang.String">
+			<column name="PRODUCT_CODE" />
+		</property>
+		<property name="disctype" type="java.lang.String">
+			<column name="DISC_TYPE" />
+		</property>
+		<property name="discount" type="java.lang.String">
+			<column name="DISCOUNT" />
+		</property>
+		<property name="schemeno" type="java.lang.String">
+			<column name="SCHEME_NO" />
+		</property>
+		<property name="schemesrno" type="java.lang.String">
+			<column name="SCHEME_SR_NO" />
+		</property>
+		<property name="applicable_paymodes" type="java.lang.String">
+			<column name="APPLICABLE_PAYMODES" />
+		</property>
+	</class>
+</hibernate-mapping>

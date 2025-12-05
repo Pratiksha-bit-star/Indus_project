@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 22, 2014 5:03:16 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.JoiningType" table="IHP_JOINING_TYPE">
+        <id name="recordid" type="int">
+            <column name="RECORD_NO" />
+            <generator class="increment" />
+        </id>
+    
+        <property name="joiningCode" type="java.lang.String">
+            <column name="JOINING_CODE" />
+        </property>
+        
+        <property name="joiningType" type="java.lang.String">
+            <column name="JOINING_TYPE" />
+        </property>
+        
+        <property name="ordr" type="int">
+            <column name="ORDR" />
+        </property>
+        
+         <property name="displayName" type="java.lang.String">
+            <column name="DISPLAY_NAME" />
+        </property>
+        
+        <property name="displayedCurrency" type="java.lang.String">
+            <column name="DISPLAYED_CURRENCY" />
+        </property>
+        
+       
+        <property name="creationDate" type="java.util.Date" update="false">
+            <column name="CREATION_DATE" />
+        </property> 
+        <property name="modifiedDate" type="java.util.Date">
+            <column name="MODIFIED_DATE" />
+        </property>    
+         <property name="enable" type="boolean">
+            <column name="ENABLE" default="1" />  
+        </property>
+    </class>
+</hibernate-mapping>

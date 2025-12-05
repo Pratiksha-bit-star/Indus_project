@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 4, 2014 11:57:59 AM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.BilldeskEMI" table="BILLDESK_EMI_BANK">
+        <id name="recordID" type="java.lang.Integer">
+            <column name="SR_NO" />
+            <generator class="increment" />
+        </id>
+        <property name="EMI_BANKNAME" type="java.lang.String">
+            <column name="EMI_BANKNAME" />
+        </property>
+        <property name="EMI_MONTH" type="java.lang.Integer">
+            <column name="EMI_MONTH" />
+        </property>
+        <property name="STATUS" type="java.lang.String">
+            <column name="STATUS" />
+        </property>
+        <property name="EMI_INT" type="java.lang.Float">
+            <column name="EMI_INT" />
+        </property>       
+        <property name="EMI_INT_BK" type="java.lang.Float">
+            <column name="EMI_INT_BK" />
+        </property>
+        <property name="CREATE_DATE" type="java.util.Date" update="false">
+            <column name="CREATE_DATE" />
+        </property>
+        <property name="MODIFIED_DATE" type="java.sql.Timestamp">
+            <column name="MODIFIED_DATE" />
+        </property>
+    </class>
+</hibernate-mapping>

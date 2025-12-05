@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated 14 Sep, 2015 12:37:15 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.FollowupTypeMaster" table="IHP_FOLLOWUP_TYPE_MASTER">
+       
+         <id name="recordid" type="java.lang.Integer">
+        <column name="FOLLOWUP_TYPE_ID"/>
+	     <generator class="increment" />
+        </id>
+                
+        <property name="followup_desc" type="java.lang.String">
+            <column name="FOLLOWUP_DESC" />
+        </property>
+        
+        <property name="followup_code" type="java.lang.String">
+            <column name="FOLLOWUP_CODE" />
+        </property>                  
+        
+        <property name="creationDate" type="java.util.Date" update="false">
+            <column name="CREATED_DATE" />
+        </property>
+           <property name="modifiedDate" type="java.util.Date" update="true"> 
+            <column name="MODIFIED_DATE" />
+        </property>
+
+        <property name="created_by" type="java.lang.String">
+            <column name="CREATED_BY" />
+        </property>
+                
+        <property name="enable" type="java.lang.Boolean">
+            <column name="ENABLED" />
+        </property>
+
+     <property name="updated_by" type="java.lang.String">
+            <column name="UPDATED_BY" />
+        </property> 
+    </class>  
+</hibernate-mapping>

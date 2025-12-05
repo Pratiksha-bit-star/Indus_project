@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+                                   
+<hibernate-mapping>
+	<class name="com.indus.source.form.MailSettings" table="IHP_MAIL_SETTINGS">
+	    <id name="sr_no" column="SR_NO" type="integer">
+			<generator class="assigned"></generator>
+		</id>
+		<property name="from_mail" column="FROM_MAIL" type="string" length="50"/>
+		<property name="subject" column="SUBJECT" type="string" length="30"/>
+		<property name="from_mail_pwd" column="FROM_MAIL_PWD" type="string" length="30"/>
+		<property name="sub_code" column="SUB_CODE" type="string" length="30"/>
+		<property name="host" column="HOST" type="string" length="30"/>
+		<property name="mail_name" column="MAIL_NAME" type="string" length="30"/>
+      </class>	
+</hibernate-mapping>
+
+
+

@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 14, 2014 2:46:46 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+
+
+ <class name="com.indus.source.form.Mvt_Doctor" table="IHP_MT_DOCTORS">
+        <id name="recordId" type="java.lang.Integer">
+            <column name="RECORD_ID" />
+           	<generator class="increment" />
+        </id>
+        <property name="name" type="java.lang.String">
+            <column name="NAME" />
+        </property>
+        
+         <property name="EDUCATION" type="java.lang.String">
+            <column name="EDUCATION" />
+        </property>
+        
+         <property name="IMAGE" type="java.lang.String">
+            <column name="IMAGE" />
+        </property>
+        
+        <property name="AWARDS" type="java.lang.String">
+            <column name="AWARDS" />
+        </property>
+        
+        <property name="SPECIALIZATION_TREATMENT" type="java.lang.String">
+            <column name="SPECIALIZATION_TREATMENT" />
+        </property>
+        
+        <property name="SUBSPECIALITY" type="java.lang.String">
+            <column name="SUBSPECIALITY" />
+        </property>
+        
+        <property name="LOCATION" type="java.lang.String">
+            <column name="LOCATION" />
+        </property>
+        
+         <property name="ENABLE" type="java.lang.Integer">
+            <column name="ENABLE" />
+        </property>
+        
+        <property name="POSITION" type="java.lang.String">
+            <column name="POSITION" />
+        </property>
+        
+         <property name="DEGREE" type="java.lang.String">
+            <column name="DEGREE" />
+        </property>
+        
+        <property name="CITY" type="java.lang.String">
+            <column name="CITY" />
+        </property>
+        
+        <property name="HOSPITALNAME" type="java.lang.String">
+            <column name="HOSPITALNAME" />
+        </property>
+        
+        <property name="TREATEMENT" type="java.lang.String">
+            <column name="TREATEMENT" />
+        </property>
+        
+         <property name="EXPERIENCE" type="java.lang.Integer">
+            <column name="EXPERIENCE" />
+        </property>
+        
+         <property name="DOCTOR_URL" type="java.lang.String">
+            <column name="DOCTOR_URL" />
+        </property>
+        
+        <property name="DOCTOR_SENIOR_PRIORITY" type="java.lang.String">
+            <column name="DOCTOR_SENIOR_PRIORITY" />
+        </property>
+        
+        <property name="DOCTOR_COUNTRY" type="java.lang.String">
+            <column name="DOCTOR_COUNTRY" />
+        </property>
+        
+    </class>  
+</hibernate-mapping>

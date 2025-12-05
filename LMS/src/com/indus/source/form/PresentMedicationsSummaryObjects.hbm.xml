@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Oct 28, 2014 4:24:21 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+	<class name="com.indus.source.form.PresentMedicationsDataObjects" table="IHP_MED_PRESENT_MEDICATIONS">
+		<id name="record_id" type="int">
+			<column name="RECORD_ID" />
+			<generator class="increment" />
+		</id>
+		<property name="beneficary_id" type="java.lang.String">
+			<column name="BENEFICARY_ID" />
+		</property>
+		<property name="trade_name" type="java.lang.String">
+			<column name="TRADE_NAME" />
+		</property>
+		<property name="generic_name" type="java.lang.String">
+			<column name="GENERIC_NAME" />
+		</property>
+		<property name="creation_date" type="java.util.Date">
+            <column name="CREATION_DATE" />
+        </property>
+		   <property name="modified_date" type="java.util.Date" >
+            <column name="MODIFIED_DATE" />
+        </property>
+        <property name="updated_by" type="java.lang.String" >
+            <column name="updated_by" />
+        </property>
+		<property name="created_by" type="java.lang.String">
+            <column name="CREATED_BY" />
+        </property>
+       <!--  <property name="report_version" type="java.lang.String">
+            <column name="REPORT_VERSION" />
+        </property> -->
+	</class>
+</hibernate-mapping>

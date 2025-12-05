@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Aug 22, 2014 2:41:52 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+    <class name="com.indus.source.form.TVT" table="TVT_ICONNECT">
+      
+        <id name="record_id" type="int">
+            <column name="RECORD_ID" />
+             <generator class="assigned" />
+        </id>
+        
+        <property name="agent_id" type="java.lang.String">
+            <column name="AGENT_ID" />           
+        </property>
+        <property name="agent_name" type="java.lang.String">
+            <column name="AGENT_NAME" />
+        </property>
+        <property name="date_time" type="java.lang.String">
+            <column name="DATE_TIME" />
+        </property>
+        <property name="call_duration" type="java.lang.String">
+            <column name="CALL_DURATION" />
+        </property>
+        <property name="call_status" type="java.lang.String">
+            <column name="CALL_STATUS" />
+        </property>
+        <property name="cus_disposition" type="java.lang.String">
+            <column name="CUST_DISPOSITION" />
+        </property>
+        <property name="remarks" type="java.lang.String">
+            <column name="REMARKS" />
+        </property>
+         <property name="customer_no" type="java.lang.String">
+            <column name="CUSTOMER_PHO" />
+        </property>
+    </class>
+</hibernate-mapping>

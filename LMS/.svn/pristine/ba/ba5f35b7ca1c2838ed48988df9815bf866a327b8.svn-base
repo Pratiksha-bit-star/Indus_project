@@ -1,0 +1,36 @@
+</div><!-- mainwrapper -->
+</section>
+
+
+<div id="payment-confirm" style="display: none; ">    
+         <form id="paymentForm">  
+	          <div>
+	              <div class="input-group" style="display: flex; width:95%;"><!-- Send Transaction Alert Mail* : -->
+		            <!-- <select class="form-control" name="dislistemp" id="dislistemp12" style="margin-left: 10px">
+		              <option value="default">--Select--</option>
+		              <c:forEach items="${distby}" var="caller">
+		        	    <option value="${caller}">${caller}</option>
+		              </c:forEach>
+		            </select> -->
+		            <div class="fieldgroup">
+		            To add Multiple email ids, use comma(,) as separator
+          	<label><span>Email :</span>
+          	
+          	<!-- <input maxlength="100" type="text" placeholder="Email" name="emailto" id="emailto" /> -->
+          	<!-- <input type='text' id='example_email' name='example_email' class='form-control' value='["hello@git.com","tom@net.com"]'> -->
+          	<textarea rows="1" cols="" style="width: 175px; height: 30px;" placeholder="Email" name="emailtoPayment" id="emailtoPayment"></textarea>
+          	
+          	</label>
+          </div>
+		            
+		            
+		       </div>
+		          
+		      </div>	      		
+	         <span>&nbsp;</span><br>
+	         <input id="assignedDialog" onclick="sendPaymentEmail()" type="button" style="width:27%; height:35px; margin-left: 100px;" value="Send" class="btn btn-primary">
+	         <input id="mailType" name="mailType" type="hidden">
+	         <div ><span id="prid" style="display: none; margin-left: 100px;">Processing..</span></div>	         
+         </form>
+    </div>
+

@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+                                   "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<!-- Generated Sep 9, 2014 12:57:56 PM by Hibernate Tools 3.4.0.CR1 -->
+<hibernate-mapping>
+ <class name="com.indus.source.process.LeadDataForPGLink" table="SUBSCRIBER_CONTACT_DETAILS">
+  <id name="record_id" type="int">
+   <column name="RECORD_ID"/>
+            <generator class="sequence">
+            <param name="sequence">source_lead</param>
+            </generator>
+  </id>
+  
+  <property generated="never" lazy="false" name="full_Name" type="java.lang.String">
+   <column name="FULL_NAME"/>
+  </property>
+  <property generated="never" lazy="false" name="email_Id" type="java.lang.String">
+   <column name="EMAIL_ID"/>
+  </property>
+  <property generated="never" lazy="false" name="contact_No" type="java.lang.String">
+   <column name="CONTACT_NO"/>
+  </property>
+  <property generated="never" lazy="false" name="age" type="java.lang.String">
+   <column name="AGE"/>
+  </property>
+  <property generated="never" lazy="false" name="city" type="java.lang.String">
+   <column name="CITY"/>
+  </property>
+  <property generated="never" lazy="false" name="gender" type="java.lang.String">
+   <column name="GENDER"/>
+  </property>
+  
+   </class>
+</hibernate-mapping>

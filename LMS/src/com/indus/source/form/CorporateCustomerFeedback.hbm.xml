@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+<class name="com.indus.source.form.CorporateCustomerFeedback" table="Corporate_Customer_Feedback">
+<id name="id" type="int">
+<column name="id" />
+<generator class="increment" />
+</id>
+<property name="name" column="name" type="string"/>
+<property name="corporate_name" column="corporate_name" type="string"/>
+<property name="phone" column="phone" type="string"/>
+<property name="checkup" column="checkup" type="string" />
+<property name="facilities" column="facilities" type="string" />
+<property name="experience" column="experience" type="string" />
+<property name="updated_at" column="updated_at" type="timestamp" />
+<property name="created_at" column="created_at" type="timestamp" />
+</class>
+</hibernate-mapping>
+ 
